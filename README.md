@@ -8,22 +8,22 @@
 
 <p align="center">
   <img alt="Projects" src="https://img.shields.io/badge/Flagship%20Projects-18-0969da?style=flat-square" />
-  <img alt="Submissions" src="https://img.shields.io/badge/Public%20PRs%20%2F%20Issues-57-1f883d?style=flat-square" />
-  <img alt="Independent Defects" src="https://img.shields.io/badge/Independent%20Defects-101-cf222e?style=flat-square" />
+  <img alt="Submissions" src="https://img.shields.io/badge/Public%20PRs%20%2F%20Issues-56-1f883d?style=flat-square" />
+  <img alt="Independent Defects" src="https://img.shields.io/badge/Independent%20Defects-100-cf222e?style=flat-square" />
   <img alt="Discovery Window" src="https://img.shields.io/badge/Discovery%20Window-3%20Days%20(2026--12--29~31)-bf8700?style=flat-square" />
   <img alt="Merged" src="https://img.shields.io/badge/Upstream%20Merged-3-8250df?style=flat-square" />
-  <img alt="Maintainer Approved" src="https://img.shields.io/badge/Maintainer%20Approved-5-1a7f37?style=flat-square" />
+  <img alt="Maintainer Approved" src="https://img.shields.io/badge/Maintainer%20Approved-4-1a7f37?style=flat-square" />
 </p>
 
-A public, verifiable registry of **101 real-world defects automatically discovered with surgical minimal fix PRs in just 3 days (`2026-12-29` – `2026-12-31`)** across **18 flagship safety-critical & high-assurance open-source projects** (upstream mainline).
+A public, verifiable registry of **100 real-world defects automatically discovered with surgical minimal fix PRs in just 3 days (`2026-12-29` – `2026-12-31`)** across **18 flagship safety-critical & high-assurance open-source projects** (upstream mainline).
 
-> **Why This Matters**: These flagship repositories have already undergone **years of continuous traditional static/dynamic scanning** as well as **multiple waves of AI-driven open-source security sweeps this year**. Uncovering 101 additional real defects with precision minimal fixes in 72 hours shows that critical unexposed vulnerabilities remain widespread in high-assurance software — and provides direct, reproducible proof of our solution's superiority over conventional approaches.
+> **Why This Matters**: These flagship repositories have already undergone **years of continuous traditional static/dynamic scanning** as well as **multiple waves of AI-driven open-source security sweeps this year**. Uncovering 100 additional real defects with precision minimal fixes in 72 hours shows that critical unexposed vulnerabilities remain widespread in high-assurance software — and provides direct, reproducible proof of our solution's superiority over conventional approaches.
 
 - **Evidence & Fix Standard (Co-TDD Foundation)**: Every entry links directly to a public upstream Pull Request or Issue providing root-cause analysis, minimal reproducers/regression unit tests, and **precision minimal patches** ready for upstream merge. Multi-defect PRs are itemized (`①②③`) and counted strictly by independent defect.
 - **Classification**: Defects are categorized using **MITRE CWE** alongside standard high-assurance embedded software defect classes (memory safety, integer overflow/underflow & UB, concurrency/state-machine logic, protocol/storage parsing, resource lifecycle, and cryptographic API compliance).
 - **Responsible Disclosure**: Security-sensitive vulnerabilities reported under coordinated disclosure (private security advisories or pending CVEs) are **strictly excluded** from this repository until upstream maintainers publish an official fix and advisory.
 
-> 🇨🇳 **中文读者**：完整中文版荣誉墙请直接查看 **[README.zh-CN.md](README.zh-CN.md)**（涵盖全部 18 个开源嵌入式项目、57 项公开提案、101 个独立真实缺陷及实时合入状态）。
+> 🇨🇳 **中文读者**：完整中文版荣誉墙请直接查看 **[README.zh-CN.md](README.zh-CN.md)**（涵盖全部 18 个开源嵌入式项目、56 项公开提案、100 个独立真实缺陷及实时合入状态）。
 
 ---
 
@@ -34,7 +34,7 @@ A public, verifiable registry of **101 real-world defects automatically discover
 | Project | Domain | Public Proposals | Independent Defects | Upstream Status Highlights |
 | :--- | :--- | :---: | :---: | :--- |
 | **Apache NuttX** (`apache/nuttx`) | POSIX Embedded RTOS | 10 | **24** | **1 Approved** (`#24555`), 9 PRs under review |
-| **RIOT-OS** (`RIOT-OS/RIOT`) | IoT / MCU RTOS | 6 | **11** | **1 Merged** (`#23411`), **1 Approved** (`#23407`), 4 PRs under review |
+| **RIOT-OS** (`RIOT-OS/RIOT`) | IoT / MCU RTOS | 5 | **10** | **1 Merged** (`#23411`), 4 PRs under review |
 | **libcoap** (`obgm/libcoap`) | CoAP / IoT Protocol Library | 5 | **8** | 5 PRs under review (`#2431`–`#2435`) |
 | **ARM CMSIS-DSP** (`ARM-software/CMSIS-DSP`) | Cortex-M / Cortex-A DSP & Math Library | 4 | **8** | 4 PRs under review (`#423`–`#426`) |
 | **Zephyr RTOS** (`zephyrproject-rtos/zephyr`) | Safety & IoT RTOS | 5 | **7** | 2 Issues maintainer-confirmed, 3 PRs under review |
@@ -51,7 +51,7 @@ A public, verifiable registry of **101 real-world defects automatically discover
 | **TinyUSB** (`hathach/tinyusb`) | Embedded USB Stack | 1 | **1** | Maintainer Fix PR `#4929` Under Review (opened within 2h) |
 | **Mbed TLS** (`Mbed-TLS/mbedtls`) | TLS & PSA Crypto Library | 1 | **1** | 1 PR open (with ChangeLog entry) |
 | **littlefs** (`littlefs-project/littlefs`) | Fail-Safe Flash Filesystem | 1 | **1** | 1 Issue & 1 PR open |
-| **Total (18 Flagship Projects)** | **RTOS · DSP · AMP · ROS 2 · Protocol · FS · Crypto · UI** | **57** | **101** | **3 Merged · 5 Maintainer-Approved · 2 Confirmed** |
+| **Total (18 Flagship Projects)** | **RTOS · DSP · AMP · ROS 2 · Protocol · FS · Crypto · UI** | **56** | **100** | **3 Merged · 4 Maintainer-Approved · 2 Confirmed** |
 
 ---
 
@@ -86,7 +86,6 @@ A public, verifiable registry of **101 real-world defects automatically discover
 | **RIOT-OS**<br>`RIOT-OS/RIOT` | **2** | Under Review<br><sub>Found 2026-12-30</sub> | **AEAD Decrypt Length Underflow OOB Read & Key Residue (CWE-191 / CWE-125 / CWE-226)**<br>`sys/crypto/chacha20poly1305.c` (`chacha20poly1305_decrypt()`): ① missing `cipherlen < 16` check causes `size_t` underflow and heap OOB read; ② stack key context `ctx` is not wiped after decryption | [PR #23404](https://github.com/RIOT-OS/RIOT/pull/23404) |
 | **RIOT-OS**<br>`RIOT-OS/RIOT` | **2** | Under Review<br><sub>Found 2026-12-30</sub> | **Ring-Buffer Addition Wrap & Wraparound Off-by-2 Offset (CWE-190 / CWE-125)**<br>`sys/chunked_ringbuffer/chunked_ringbuffer.c` (`crb_peek_bytes()`): ① `offset + len` unsigned overflow bypasses bounds check; ② tail wraparound `start - buffer_end + 1` is off by 2 bytes and forms an out-of-bounds pointer | [PR #23405](https://github.com/RIOT-OS/RIOT/pull/23405) |
 | **RIOT-OS**<br>`RIOT-OS/RIOT` | **2** | Under Review<br><sub>Found 2026-12-30</sub> | **CoAP Resource Directory Parser Out-of-Bounds Reads (CWE-125)**<br>`sys/net/application_layer/cord/ep/cord_ep.c` (`_on_discover()`): ① two loops dereference `*start`/`*end` before checking `< limit`; ② post-loop code dereferences 1 byte past `limit` without checking `>= limit` | [PR #23406](https://github.com/RIOT-OS/RIOT/pull/23406) |
-| **RIOT-OS**<br>`RIOT-OS/RIOT` | **1** | **Approved**<br><sub>Found 2026-12-30</sub> | **Signed `INT32_MIN` Negation Undefined Behavior (CWE-190)**<br>① `fmt_s32_dfp()` (`sys/fmt/fmt.c`) directly computes `-val` on `int32_t`, triggering signed integer overflow UB when `val == INT32_MIN` (`-2147483648`) | [PR #23407](https://github.com/RIOT-OS/RIOT/pull/23407) |
 | **RIOT-OS**<br>`RIOT-OS/RIOT` | **3** | Under Review<br><sub>Found 2026-12-30</sub> | **EEPROM Registry Off-by-One Data Corruption, Wrap & Stale Pointer (CWE-193 / CWE-190 / CWE-908)**<br>`sys/eepreg/eepreg.c`: ① `_move_data()` `len - count` off-by-one skips first byte and overwrites 1 byte OOB (`"1234"` becomes `"A234"`); ② `_new_entry()` 32-bit `meta_len + data_len` wrap & `uint8_t` name truncation; ③ `eepreg_write()` uses stale `reg_end` before init | [PR #23408](https://github.com/RIOT-OS/RIOT/pull/23408) |
 | **CANopenNode**<br>`CANopenNode/CANopenNode` | **1** | Under Review<br><sub>Found 2026-12-29</sub> | **Single-Precision Truncation of `REAL64` Double Parsing (CWE-681)**<br>① `CO_fifo_cpyTok2R64()` calls `strtof()` instead of `strtod()`, truncating IEEE-754 double precision and overflowing valid values to `+inf` (community fix PR `#681` opened within 7h) | [Issue #680](https://github.com/CANopenNode/CANopenNode/issues/680)<br>[PR #681](https://github.com/CANopenNode/CANopenNode/pull/681) |
 | **CANopenNode**<br>`CANopenNode/CANopenNode` | **1** | Under Review<br><sub>Found 2026-12-30</sub> | **Reversed `\|\|` Short-Circuit Swallowing Next Command (CWE-670)**<br>① 8 sites in `CO_fifo_cpyTok2Hex`/`Vs`/`B64` evaluate `CO_fifo_trimSpaces() \|\| (c == DELIM_COMMAND)` in reversed order, swallowing the next command after a comment newline | [Issue #682](https://github.com/CANopenNode/CANopenNode/issues/682)<br>[PR #685](https://github.com/CANopenNode/CANopenNode/pull/685) |
@@ -116,7 +115,7 @@ A public, verifiable registry of **101 real-world defects automatically discover
 | **ARM CMSIS-DSP**<br>`ARM-software/CMSIS-DSP` | **2** | Under Review<br><sub>Found 2026-12-31</sub> | **Signed Left-Shift Undefined Behavior Across Valid Q31 Domain (CWE-190 / CWE-758)**<br>`Source/ControllerFunctions/arm_sin_cos_q31.c` (`arm_sin_cos_q31()`): ① `indexS << CONTROLLER_Q31_SHIFT` promotes `uint16_t indexS` (`[256..511]`) to signed `int`, triggering signed shift overflow UB on every negative input angle `theta < 0`; ② cubic interpolation terms `(q63_t)Df << 32`, `3*(q63_t)Df << 31`, and `(q63_t)d1 << 1` left-shift negative signed `q63_t` values | [PR #424](https://github.com/ARM-software/CMSIS-DSP/pull/424) |
 | **ARM CMSIS-DSP**<br>`ARM-software/CMSIS-DSP` | **2** | Under Review<br><sub>Found 2026-12-31</sub> | **Zero-Length `blockSize - 1` Unsigned Underflow OOB Access in Sorting Kernels (CWE-191 / CWE-787)**<br>`Source/SupportFunctions/`: ① `arm_bubble_sort_f32()` underflows `uint32_t blockSize - 1` to `UINT32_MAX` when `blockSize == 0`, triggering OOB memory access; ② `arm_selection_sort_f32()` has the identical `blockSize - 1` underflow OOB bug | [PR #425](https://github.com/ARM-software/CMSIS-DSP/pull/425) |
 | **ARM CMSIS-DSP**<br>`ARM-software/CMSIS-DSP` | **2** | Under Review<br><sub>Found 2026-12-31</sub> | **Bounds Overflow/Underflow & `numPoints == 0` Loop Underflow in Partial Convolution (CWE-190 / CWE-191 / CWE-787)**<br>`Source/FilteringFunctions/arm_conv_partial_*.c` (all 9 files): ① `(firstIndex + numPoints) > (srcALen + (srcBLen - 1U))` wraps `firstIndex + numPoints` and underflows `srcBLen - 1U` when `srcBLen == 0` (plus missing `srcALen == 0`), bypassing `ARM_MATH_ARGUMENT_ERROR`; ② 4 non-DSP loops `i <= (firstIndex + numPoints - 1)` underflow to `UINT32_MAX` on `firstIndex == 0, numPoints == 0` causing unbounded OOB writes | [PR #426](https://github.com/ARM-software/CMSIS-DSP/pull/426) |
-| **Total (18 Projects · 57 Proposals)** | **101** | **3 Merged · 5 Approved**<br><sub>2026-12-29 ~ 12-31</sub> | Covers OOB read/write, double free, integer wrap/underflow/UB, signed-to-unsigned copy/alloc overflow, NULL deref & leaks, protocol/RPC/TCP/MQTT-SN/URI/GPT/USB framing & parsing, DSP matrix/convolution/trig/sorting defects, PKCS#11 wrapper/PAL lifecycle bugs, big-endian encoding, FSM & non-blocking state corruption, unacquired mutex release, broken assertions, EEPROM/FIFO data corruption & PSA crypto context leaks | 57 Public PRs / Issues |
+| **Total (18 Projects · 56 Proposals)** | **100** | **3 Merged · 4 Approved**<br><sub>2026-12-29 ~ 12-31</sub> | Covers OOB read/write, double free, integer wrap/underflow/UB, signed-to-unsigned copy/alloc overflow, NULL deref & leaks, protocol/RPC/TCP/MQTT-SN/URI/GPT/USB framing & parsing, DSP matrix/convolution/trig/sorting defects, PKCS#11 wrapper/PAL lifecycle bugs, big-endian encoding, FSM & non-blocking state corruption, unacquired mutex release, broken assertions, EEPROM/FIFO data corruption & PSA crypto context leaks | 56 Public PRs / Issues |
 
 ---
 

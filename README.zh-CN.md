@@ -8,21 +8,21 @@
 
 <p align="center">
   <img alt="开源项目" src="https://img.shields.io/badge/%E8%A6%86%E7%9B%96%E6%97%97%E8%88%B0%E9%A1%B9%E7%9B%AE-18-0969da?style=flat-square" />
-  <img alt="公开提案" src="https://img.shields.io/badge/%E5%85%AC%E5%BC%80%20PR%20%2F%20Issue-57-1f883d?style=flat-square" />
-  <img alt="独立缺陷" src="https://img.shields.io/badge/%E7%8B%AC%E7%AB%8B%E7%9C%9F%E5%AE%9E%E7%BC%BA%E9%99%B7-101-cf222e?style=flat-square" />
+  <img alt="公开提案" src="https://img.shields.io/badge/%E5%85%AC%E5%BC%80%20PR%20%2F%20Issue-56-1f883d?style=flat-square" />
+  <img alt="独立缺陷" src="https://img.shields.io/badge/%E7%8B%AC%E7%AB%8B%E7%9C%9F%E5%AE%9E%E7%BC%BA%E9%99%B7-100-cf222e?style=flat-square" />
   <img alt="发现周期" src="https://img.shields.io/badge/%E5%8F%91%E7%8E%B0%E5%91%A8%E6%9C%9F-3%E5%A4%A9%20(12--29~31)-bf8700?style=flat-square" />
   <img alt="上游已合入" src="https://img.shields.io/badge/%E4%B8%8A%E6%B8%B8%E5%B7%B2%E5%90%88%E5%85%A5%20Merged-3-8250df?style=flat-square" />
-  <img alt="维护者批准" src="https://img.shields.io/badge/%E7%BB%B4%E6%8A%A4%E8%80%85%E5%B7%B2%E6%89%B9%E5%87%86%20Approved-5-1a7f37?style=flat-square" />
+  <img alt="维护者批准" src="https://img.shields.io/badge/%E7%BB%B4%E6%8A%A4%E8%80%85%E5%B7%B2%E6%89%B9%E5%87%86%20Approved-4-1a7f37?style=flat-square" />
 </p>
 
-本仓库公开记录在 **3 天内（`2026-12-29` ~ `2026-12-31`）** 对 **18 个旗舰高可信与安全关键（Safety-Critical）开源项目最新主分支**自动发现并提交**精确最小修复与回归验证**的 **101 个独立真实缺陷**，全部直链上游公开 PR / Issue。
+本仓库公开记录在 **3 天内（`2026-12-29` ~ `2026-12-31`）** 对 **18 个旗舰高可信与安全关键（Safety-Critical）开源项目最新主分支**自动发现并提交**精确最小修复与回归验证**的 **100 个独立真实缺陷**，全部直链上游公开 PR / Issue。
 
-> **为什么这份实证具有代际说服力**：上述顶级开源库此前既经历了**传统静/动态分析工具多年的持续扫描**，也在**今年经历了多波 AI 驱动的开源社区集中挖掘**。在 72 小时内仍能自动化检出 101 个真实缺陷并给出可直接合入主线的精确最小修复，不仅表明高可信软件中依然存在大量未被暴露的深层隐患，也用公开可复核的真实案例实证了本方案相对传统方案与常规 AI 扫描的显著优越性。
+> **为什么这份实证具有代际说服力**：上述顶级开源库此前既经历了**传统静/动态分析工具多年的持续扫描**，也在**今年经历了多波 AI 驱动的开源社区集中挖掘**。在 72 小时内仍能自动化检出 100 个真实缺陷并给出可直接合入主线的精确最小修复，不仅表明高可信软件中依然存在大量未被暴露的深层隐患，也用公开可复核的真实案例实证了本方案相对传统方案与常规 AI 扫描的显著优越性。
 
 - **实证与精确最小修复口径（Co-TDD 基座）**：不止于缺陷检出——每条记录均附带代码级根因分析、最小复现/回归测试与面向主线合入标准的**精确最小修复补丁**，直链上游公开 PR / Issue；问题类型采用 **MITRE CWE + 高可信嵌入式工程通用缺陷分类**，多缺陷合一 PR 以 `①②③` 逐项拆分精确计数。
 - **负责任披露原则**：涉及安全敏感、正处于上游协调披露期的私有安全通告（Private Advisory / 待公开 CVE）**绝不提前录入本公开仓库**，仅待上游完成修复并正式公开后纳入“已公开安全通告”章节。
 
-> **实测战绩汇总**（截至 `2026-12-31`）：覆盖 **18 个**旗舰开源嵌入式项目 · 累计公开提交 **57 项**上游 PR / Issue · 实测确认 **101 个**独立真实缺陷（其中 **3 项 PR 已获上游合入 Merged**、**5 项 PR 已获核心维护者批准 Approved**、**2 项 Issue 获维护者复现确认**）。
+> **实测战绩汇总**（截至 `2026-12-31`）：覆盖 **18 个**旗舰开源嵌入式项目 · 累计公开提交 **56 项**上游 PR / Issue · 实测确认 **100 个**独立真实缺陷（其中 **3 项 PR 已获上游合入 Merged**、**4 项 PR 已获核心维护者批准 Approved**、**2 项 Issue 获维护者复现确认**）。
 
 ---
 
@@ -31,7 +31,7 @@
 | 项目 | 领域 | 公开提案数 | 独立缺陷数 | 上游最新进展 |
 | :--- | :--- | :---: | :---: | :--- |
 | **Apache NuttX** (`apache/nuttx`) | POSIX 嵌入式 RTOS | 10 | **24** | **已批准 1 项**（`#24555`），9 项 PR 审阅中 |
-| **RIOT-OS** (`RIOT-OS/RIOT`) | 物联网 / MCU RTOS | 6 | **11** | **已合入 1 项**（`#23411`），**已获批准 1 项**（`#23407`），4 项 PR 审阅中 |
+| **RIOT-OS** (`RIOT-OS/RIOT`) | 物联网 / MCU RTOS | 5 | **10** | **已合入 1 项**（`#23411`），4 项 PR 审阅中 |
 | **libcoap** (`obgm/libcoap`) | CoAP / 物联网协议栈 | 5 | **8** | 5 项 PR 审阅中（`#2431`–`#2435`） |
 | **ARM CMSIS-DSP** (`ARM-software/CMSIS-DSP`) | Cortex-M / Cortex-A 数字信号与数学计算库 | 4 | **8** | 4 项 PR 审阅中（`#423`–`#426`） |
 | **Zephyr RTOS** (`zephyrproject-rtos/zephyr`) | 高安全与物联网 RTOS | 5 | **7** | 2 项 Issue 维护者确认，3 项 PR 审阅中 |
@@ -48,7 +48,7 @@
 | **TinyUSB** (`hathach/tinyusb`) | 嵌入式 USB 协议栈 | 1 | **1** | 官方修复 PR `#4929` 审阅中（2 小时内采纳） |
 | **Mbed TLS** (`Mbed-TLS/mbedtls`) | TLS 与 PSA 密码学库 | 1 | **1** | 1 项 PR 审阅中（附 `ChangeLog.d`） |
 | **littlefs** (`littlefs-project/littlefs`) | 掉电安全 Flash 文件系统 | 1 | **1** | 1 项 Issue 与 1 项 PR 待审 |
-| **合计（18 个旗舰项目）** | **RTOS · DSP · AMP · ROS 2 · 协议栈 · 文件系统 · 密码库 · GUI** | **57** | **101** | **3 已合入 · 5 维护者批准 · 2 已确认** |
+| **合计（18 个旗舰项目）** | **RTOS · DSP · AMP · ROS 2 · 协议栈 · 文件系统 · 密码库 · GUI** | **56** | **100** | **3 已合入 · 4 维护者批准 · 2 已确认** |
 
 ---
 
@@ -83,7 +83,6 @@
 | **RIOT-OS** (`RIOT-OS/RIOT`) | **2** | 审阅中<br><sub>发现 2026-12-30</sub> | **认证加密解密长度下溢越界读与密钥残留缺陷（CWE-191 / CWE-125 / CWE-226）**<br>`sys/crypto/chacha20poly1305.c` `chacha20poly1305_decrypt()`：① 缺失 `cipherlen < 16` 校验致 `size_t` 下溢堆越界读；② 解密后未擦除栈上密钥上下文 `ctx`（附回归单测） | [PR #23404](https://github.com/RIOT-OS/RIOT/pull/23404) |
 | **RIOT-OS** (`RIOT-OS/RIOT`) | **2** | 审阅中<br><sub>发现 2026-12-30</sub> | **环形缓冲区边界加法回绕与回绕偏移差 2 字节缺陷（CWE-190 / CWE-125）**<br>`sys/chunked_ringbuffer/chunked_ringbuffer.c` `crb_peek_bytes()`：① `offset + len` 无符号加法回绕绕过边界检查；② 跨尾回绕 `start - buffer_end + 1` 偏移差 2 字节且构造越界指针（附回归单测） | [PR #23405](https://github.com/RIOT-OS/RIOT/pull/23405) |
 | **RIOT-OS** (`RIOT-OS/RIOT`) | **2** | 审阅中<br><sub>发现 2026-12-30</sub> | **CoAP 资源目录报文解析 4 处越界读缺陷（CWE-125）**<br>`sys/net/application_layer/cord/ep/cord_ep.c` `_on_discover()`：① 两处循环先解引用 `*start`/`*end` 再判 `< limit`；② 循环外未判 `>= limit` 解引用尾后 1 字节 | [PR #23406](https://github.com/RIOT-OS/RIOT/pull/23406) |
-| **RIOT-OS** (`RIOT-OS/RIOT`) | **1** | **已获批准 Approved**<br><sub>发现 2026-12-30</sub> | **有符号最小负数取反未定义行为缺陷（CWE-190）**<br>① `sys/fmt/fmt.c` `fmt_s32_dfp()` 直接对 `int32_t` 执行 `-val`，当 `val == INT32_MIN`（`-2147483648`）时触发有符号整数溢出 UB | [PR #23407](https://github.com/RIOT-OS/RIOT/pull/23407) |
 | **RIOT-OS** (`RIOT-OS/RIOT`) | **3** | 审阅中<br><sub>发现 2026-12-30</sub> | **EEPROM 注册表搬移差一损坏、空间加法回绕与冷启陈旧指针缺陷（CWE-193 / CWE-190 / CWE-908）**<br>`sys/eepreg/eepreg.c`：① `_move_data()` `len - count` 差一漏拷首字节并越界覆写 1 字节（删首项后 `"1234"` 变为 `"A234"`）；② `_new_entry()` `meta_len + data_len` 32 位回绕与 `uint8_t` 名称截断；③ `eepreg_write()` 初始化前读取陈旧 `reg_end` | [PR #23408](https://github.com/RIOT-OS/RIOT/pull/23408) |
 | **CANopenNode** (`CANopenNode/CANopenNode`) | **1** | 审阅中<br><sub>发现 2026-12-29</sub> | **数值计算与精度截断缺陷（CWE-681）**<br>① `CO_fifo_cpyTok2R64()` 误用单精度 `strtof()` 解析 64 位双精度浮点数 `REAL64` 致精度丢失与大数溢出 `+inf`（社区 7 小时内响应提交修复 PR `#681`） | [Issue #680](https://github.com/CANopenNode/CANopenNode/issues/680) · [PR #681](https://github.com/CANopenNode/CANopenNode/pull/681) |
 | **CANopenNode** (`CANopenNode/CANopenNode`) | **1** | 审阅中<br><sub>发现 2026-12-30</sub> | **协议解析与输入边界缺陷（CWE-670）**<br>① `CO_fifo_cpyTok2Hex`/`Vs`/`B64` 8 处 `CO_fifo_trimSpaces() \|\| (c == DELIM_COMMAND)` 短路顺序反转，注释换行后吞掉下一条命令 | [Issue #682](https://github.com/CANopenNode/CANopenNode/issues/682) · [PR #685](https://github.com/CANopenNode/CANopenNode/pull/685) |
@@ -113,7 +112,7 @@
 | **ARM CMSIS-DSP** (`ARM-software/CMSIS-DSP`) | **2** | 审阅中<br><sub>发现 2026-12-31</sub> | **合法 Q31 域内有符号左移未定义行为缺陷（CWE-190 / CWE-758）**<br>`Source/ControllerFunctions/arm_sin_cos_q31.c` `arm_sin_cos_q31()`：① `indexS << CONTROLLER_Q31_SHIFT` 将 `uint16_t indexS`（负角区间 `[256..511]`）整型提升为有符号 `int` 后左移 23 位，对所有负角度 `theta < 0` 触发有符号左移溢出 UB；② 三次插值项 `(q63_t)Df << 32`、`3*(q63_t)Df << 31` 与 `(q63_t)d1 << 1` 对负有符号 `q63_t` 执行左移触发 C11 UB | [PR #424](https://github.com/ARM-software/CMSIS-DSP/pull/424) |
 | **ARM CMSIS-DSP** (`ARM-software/CMSIS-DSP`) | **2** | 审阅中<br><sub>发现 2026-12-31</sub> | **排序内核 `blockSize == 0` 无符号下溢越界访问缺陷（CWE-191 / CWE-787）**<br>`Source/SupportFunctions/`：① `arm_bubble_sort_f32()` 在 `blockSize == 0` 时将无符号 `blockSize - 1` 下溢为 `UINT32_MAX`，引发堆缓冲区越界读写；② `arm_selection_sort_f32()` 存在完全相同的 `blockSize - 1` 下溢越界缺陷 | [PR #425](https://github.com/ARM-software/CMSIS-DSP/pull/425) |
 | **ARM CMSIS-DSP** (`ARM-software/CMSIS-DSP`) | **2** | 审阅中<br><sub>发现 2026-12-31</sub> | **部分卷积边界检查溢出/下溢与 `numPoints == 0` 无限越界写循环缺陷（CWE-190 / CWE-191 / CWE-787）**<br>`Source/FilteringFunctions/arm_conv_partial_*.c`（全 9 文件）：① `(firstIndex + numPoints) > (srcALen + (srcBLen - 1U))` 存在 `firstIndex + numPoints` 32 位回绕与 `srcBLen == 0` 下溢（且漏判 `srcALen == 0`），绕过 `ARM_MATH_ARGUMENT_ERROR` 校验；② 4 处非 DSP 标量循环 `i <= (firstIndex + numPoints - 1)` 在 `firstIndex == 0, numPoints == 0` 时下溢为 `UINT32_MAX` 导致无界越界写 | [PR #426](https://github.com/ARM-software/CMSIS-DSP/pull/426) |
-| **合计（18 个开源项目 · 57 项提案）** | **101** | **3 已合入 · 5 已批准**<br><sub>2026-12-29 ~ 12-31</sub> | 覆盖内存越界写/读、双重释放、整数回绕/下溢/UB、有符号转无符号拷贝与分配溢出、空指针/泄漏、协议/RPC/TCP/MQTT-SN/URI/分区/USB 帧解析、DSP 矩阵/卷积/三角函数/排序内核缺陷、PKCS#11 封装层与 PAL 生命周期缺陷、大端编码错误、状态机与非阻塞状态损坏、未持锁释放、断言赋值失效、EEPROM/FIFO 数据损坏与 PSA 加密上下文释放等核心嵌入式缺陷族 | 57 项上游 PR / Issue |
+| **合计（18 个开源项目 · 56 项提案）** | **100** | **3 已合入 · 4 已批准**<br><sub>2026-12-29 ~ 12-31</sub> | 覆盖内存越界写/读、双重释放、整数回绕/下溢/UB、有符号转无符号拷贝与分配溢出、空指针/泄漏、协议/RPC/TCP/MQTT-SN/URI/分区/USB 帧解析、DSP 矩阵/卷积/三角函数/排序内核缺陷、PKCS#11 封装层与 PAL 生命周期缺陷、大端编码错误、状态机与非阻塞状态损坏、未持锁释放、断言赋值失效、EEPROM/FIFO 数据损坏与 PSA 加密上下文释放等核心嵌入式缺陷族 | 56 项上游 PR / Issue |
 
 ---
 
