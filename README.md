@@ -7,23 +7,23 @@
 </p>
 
 <p align="center">
-  <img alt="Projects" src="https://img.shields.io/badge/Flagship%20Projects-16-0969da?style=flat-square" />
-  <img alt="Submissions" src="https://img.shields.io/badge/Public%20PRs%20%2F%20Issues-51-1f883d?style=flat-square" />
-  <img alt="Independent Defects" src="https://img.shields.io/badge/Independent%20Defects-87-cf222e?style=flat-square" />
+  <img alt="Projects" src="https://img.shields.io/badge/Flagship%20Projects-18-0969da?style=flat-square" />
+  <img alt="Submissions" src="https://img.shields.io/badge/Public%20PRs%20%2F%20Issues-57-1f883d?style=flat-square" />
+  <img alt="Independent Defects" src="https://img.shields.io/badge/Independent%20Defects-101-cf222e?style=flat-square" />
   <img alt="Discovery Window" src="https://img.shields.io/badge/Discovery%20Window-3%20Days%20(2026--12--29~31)-bf8700?style=flat-square" />
   <img alt="Merged" src="https://img.shields.io/badge/Upstream%20Merged-3-8250df?style=flat-square" />
   <img alt="Maintainer Approved" src="https://img.shields.io/badge/Maintainer%20Approved-5-1a7f37?style=flat-square" />
 </p>
 
-A public, verifiable registry of **87 real-world defects automatically discovered with surgical minimal fix PRs in just 3 days (`2026-12-29` – `2026-12-31`)** across **16 flagship safety-critical & high-assurance open-source projects** (upstream mainline).
+A public, verifiable registry of **101 real-world defects automatically discovered with surgical minimal fix PRs in just 3 days (`2026-12-29` – `2026-12-31`)** across **18 flagship safety-critical & high-assurance open-source projects** (upstream mainline).
 
-> **Why This Matters**: These flagship repositories have already undergone **years of continuous traditional static/dynamic scanning** as well as **multiple waves of AI-driven open-source security sweeps this year**. Uncovering 87 additional real defects with precision minimal fixes in 72 hours shows that critical unexposed vulnerabilities remain widespread in high-assurance software — and provides direct, reproducible proof of our solution's superiority over conventional approaches.
+> **Why This Matters**: These flagship repositories have already undergone **years of continuous traditional static/dynamic scanning** as well as **multiple waves of AI-driven open-source security sweeps this year**. Uncovering 101 additional real defects with precision minimal fixes in 72 hours shows that critical unexposed vulnerabilities remain widespread in high-assurance software — and provides direct, reproducible proof of our solution's superiority over conventional approaches.
 
 - **Evidence & Fix Standard (Co-TDD Foundation)**: Every entry links directly to a public upstream Pull Request or Issue providing root-cause analysis, minimal reproducers/regression unit tests, and **precision minimal patches** ready for upstream merge. Multi-defect PRs are itemized (`①②③`) and counted strictly by independent defect.
 - **Classification**: Defects are categorized using **MITRE CWE** alongside standard high-assurance embedded software defect classes (memory safety, integer overflow/underflow & UB, concurrency/state-machine logic, protocol/storage parsing, resource lifecycle, and cryptographic API compliance).
 - **Responsible Disclosure**: Security-sensitive vulnerabilities reported under coordinated disclosure (private security advisories or pending CVEs) are **strictly excluded** from this repository until upstream maintainers publish an official fix and advisory.
 
-> 🇨🇳 **中文读者**：完整中文版荣誉墙请直接查看 **[README.zh-CN.md](README.zh-CN.md)**（涵盖全部 16 个开源嵌入式项目、51 项公开提案、87 个独立真实缺陷及实时合入状态）。
+> 🇨🇳 **中文读者**：完整中文版荣誉墙请直接查看 **[README.zh-CN.md](README.zh-CN.md)**（涵盖全部 18 个开源嵌入式项目、57 项公开提案、101 个独立真实缺陷及实时合入状态）。
 
 ---
 
@@ -36,9 +36,11 @@ A public, verifiable registry of **87 real-world defects automatically discovere
 | **Apache NuttX** (`apache/nuttx`) | POSIX Embedded RTOS | 10 | **24** | **1 Approved** (`#24555`), 9 PRs under review |
 | **RIOT-OS** (`RIOT-OS/RIOT`) | IoT / MCU RTOS | 6 | **11** | **1 Merged** (`#23411`), 5 PRs under review |
 | **libcoap** (`obgm/libcoap`) | CoAP / IoT Protocol Library | 5 | **8** | 5 PRs under review (`#2431`–`#2435`) |
+| **ARM CMSIS-DSP** (`ARM-software/CMSIS-DSP`) | Cortex-M / Cortex-A DSP & Math Library | 4 | **8** | 4 PRs under review (`#423`–`#426`) |
 | **Zephyr RTOS** (`zephyrproject-rtos/zephyr`) | Safety & IoT RTOS | 5 | **7** | 2 Issues maintainer-confirmed, 3 PRs under review |
 | **Eclipse Paho Embedded C** (`eclipse-paho/paho.mqtt.embedded-c`) | MQTT Protocol Stack | 3 | **6** | 3 PRs & 2 Issues open |
 | **OpenAMP** (`OpenAMP/open-amp`) | AMP RPMsg / VirtIO / Remoteproc | 3 | **6** | 3 PRs under review (`#725`–`#727`, checkpatch green) |
+| **FreeRTOS corePKCS11** (`FreeRTOS/corePKCS11`) | Embedded PKCS#11 Wrapper & PAL | 2 | **6** | 2 PRs under review (`#223`–`#224`, with unit tests) |
 | **CANopenNode** (`CANopenNode/CANopenNode`) | Industrial CANopen Stack | 3 | **4** | Community fix PR `#681` opened within 7h; 2 PRs open |
 | **Contiki-NG** (`contiki-ng/contiki-ng`) | Low-Power IoT OS | 3 | **4** | **3 Maintainer-Approved** (`#3381`, `#3382`, `#3383`) |
 | **Micro XRCE-DDS Client** (`eProsima/Micro-XRCE-DDS-Client`) | Embedded ROS 2 / micro-ROS DDS | 3 | **4** | 3 PRs under review (`#445`–`#447`, DCO green) |
@@ -49,7 +51,7 @@ A public, verifiable registry of **87 real-world defects automatically discovere
 | **TinyUSB** (`hathach/tinyusb`) | Embedded USB Stack | 1 | **1** | **Maintainer Fix PR `#4929` Approved** (opened within 2h) |
 | **Mbed TLS** (`Mbed-TLS/mbedtls`) | TLS & PSA Crypto Library | 1 | **1** | 1 PR open (with ChangeLog entry) |
 | **littlefs** (`littlefs-project/littlefs`) | Fail-Safe Flash Filesystem | 1 | **1** | 1 Issue & 1 PR open |
-| **Total (16 Flagship Projects)** | **RTOS · AMP · ROS 2 · Protocol · FS · Crypto · UI** | **51** | **87** | **3 Merged · 5 Maintainer-Approved · 2 Confirmed** |
+| **Total (18 Flagship Projects)** | **RTOS · DSP · AMP · ROS 2 · Protocol · FS · Crypto · UI** | **57** | **101** | **3 Merged · 5 Maintainer-Approved · 2 Confirmed** |
 
 ---
 
@@ -108,7 +110,13 @@ A public, verifiable registry of **87 real-world defects automatically discovere
 | **Micro XRCE-DDS Client**<br>`eProsima/Micro-XRCE-DDS-Client` | **1** | Under Review<br><sub>Found 2026-12-31</sub> | **Unbounded Cumulative Timeout Wait Ignoring `remaining_time` (CWE-670)**<br>① `uxr_run_session_until_one_status()` (`src/c/core/session/session.c`) computes `remaining_time` each iteration but passes full `timeout_ms` to `listen_message_reliably()`, exceeding the caller deadline when unrelated frames arrive | [PR #447](https://github.com/eProsima/Micro-XRCE-DDS-Client/pull/447) |
 | **wolfMQTT**<br>`wolfSSL/wolfMQTT` | **1** | Under Review<br><sub>Found 2026-12-31</sub> | **Unconditional `memcpy(dst, NULL, 0)` Undefined Behavior on Valid Empty Publish (CWE-476 / CWE-758)**<br>① `SN_Encode_Publish()` (`src/mqtt_sn_packet.c`) permits zero-length MQTT-SN publishes with `publish->buffer == NULL` yet unconditionally calls `XMEMCPY()` on `publish->buffer` (with regression unit test) | [PR #640](https://github.com/wolfSSL/wolfMQTT/pull/640) |
 | **wolfMQTT**<br>`wolfSSL/wolfMQTT` | **1** | Under Review<br><sub>Found 2026-12-31</sub> | **DTLS Non-Blocking Extended-Length Header Framing Corruption (CWE-670)**<br>① `SN_Packet_Read()` (`src/mqtt_sn_packet.c`) reads the second 2 bytes of an extended-length (`SN_PACKET_LEN_IND`) DTLS header without advancing `client->packet.stat` past `MQTT_PK_BEGIN`, overwriting `rx_buf[0..1]` on `MQTT_CODE_CONTINUE` resume (with non-blocking unit test) | [PR #641](https://github.com/wolfSSL/wolfMQTT/pull/641) |
-| **Total (16 Projects · 51 Proposals)** | **87** | **3 Merged · 5 Approved**<br><sub>2026-12-29 ~ 12-31</sub> | Covers OOB read/write, double free, integer wrap/underflow/UB, signed-to-unsigned copy overflow, NULL deref & leaks, protocol/RPC/TCP/MQTT-SN/URI/GPT/USB framing & parsing, big-endian encoding, FSM & non-blocking state corruption, unacquired mutex release, broken assertions, EEPROM/FIFO data corruption & PSA crypto context leaks | 51 Public PRs / Issues |
+| **FreeRTOS corePKCS11**<br>`FreeRTOS/corePKCS11` | **3** | Under Review<br><sub>Found 2026-12-31</sub> | **POSIX PAL `ftell()` Sign Wrap, Short `fread()` Leak & NULL Filename Deref (CWE-195 / CWE-401 / CWE-476)**<br>`source/portable/os/posix/core_pkcs11_pal.c`: ① `prvReadData()` stores `long ftell()` directly in `size_t`, wrapping `-1L` to `SIZE_MAX` in `malloc()`; ② short `fread()` fails without freeing `*ppucData` or clearing outputs; ③ `PKCS11_PAL_FindObject()` passes `NULL` `pcFileName` directly to `prvFileExists()` / `fopen()` on unrecognized labels | [PR #223](https://github.com/FreeRTOS/corePKCS11/pull/223) |
+| **FreeRTOS corePKCS11**<br>`FreeRTOS/corePKCS11` | **3** | Under Review<br><sub>Found 2026-12-31</sub> | **Zero-Slot OOB Read / Session Leak & Missing `C_FindObjectsFinal()` (CWE-125 / CWE-401 / CWE-459)**<br>`source/core_pkcs11.c`: ① `xInitializePkcs11Token()` reads `pxSlotId[0]` OOB when `xGetSlotList()` returns 0 slots; ② `xInitializePkcs11Session()` leaks `pxSlotId`, leaves `*pxSession` uninitialized, calls `C_Login()` and returns `CKR_OK` on 0 slots; ③ `xFindObjectWithLabelAndClass()` skips `C_FindObjectsFinal()` when `C_FindObjects()` fails, leaving the session stuck (with wrapper unit tests) | [PR #224](https://github.com/FreeRTOS/corePKCS11/pull/224) |
+| **ARM CMSIS-DSP**<br>`ARM-software/CMSIS-DSP` | **2** | Under Review<br><sub>Found 2026-12-31</sub> | **`uint16_t` Row-Offset Wraparound in Matrix-Vector & Matrix Multiplication (CWE-190 / CWE-681)**<br>`Source/MatrixFunctions/` (7 files): ① `arm_mat_vec_mult_{q15,q31}` declare flat row-offset accumulator `i` as `uint16_t`, wrapping mod 65536 and corrupting rows on `>= 65536`-element matrices; ② `arm_mat_mult_q7` (scalar), `arm_mat_mult_q31` (MVE), and `arm_mat_cmplx_mult_{f16,f32,q31}` (MVE) have the identical `uint16_t i` wraparound | [PR #423](https://github.com/ARM-software/CMSIS-DSP/pull/423) |
+| **ARM CMSIS-DSP**<br>`ARM-software/CMSIS-DSP` | **2** | Under Review<br><sub>Found 2026-12-31</sub> | **Signed Left-Shift Undefined Behavior Across Valid Q31 Domain (CWE-190 / CWE-758)**<br>`Source/ControllerFunctions/arm_sin_cos_q31.c` (`arm_sin_cos_q31()`): ① `indexS << CONTROLLER_Q31_SHIFT` promotes `uint16_t indexS` (`[256..511]`) to signed `int`, triggering signed shift overflow UB on every negative input angle `theta < 0`; ② cubic interpolation terms `(q63_t)Df << 32`, `3*(q63_t)Df << 31`, and `(q63_t)d1 << 1` left-shift negative signed `q63_t` values | [PR #424](https://github.com/ARM-software/CMSIS-DSP/pull/424) |
+| **ARM CMSIS-DSP**<br>`ARM-software/CMSIS-DSP` | **2** | Under Review<br><sub>Found 2026-12-31</sub> | **Zero-Length `blockSize - 1` Unsigned Underflow OOB Access in Sorting Kernels (CWE-191 / CWE-787)**<br>`Source/SupportFunctions/`: ① `arm_bubble_sort_f32()` underflows `uint32_t blockSize - 1` to `UINT32_MAX` when `blockSize == 0`, triggering OOB memory access; ② `arm_selection_sort_f32()` has the identical `blockSize - 1` underflow OOB bug | [PR #425](https://github.com/ARM-software/CMSIS-DSP/pull/425) |
+| **ARM CMSIS-DSP**<br>`ARM-software/CMSIS-DSP` | **2** | Under Review<br><sub>Found 2026-12-31</sub> | **Bounds Overflow/Underflow & `numPoints == 0` Loop Underflow in Partial Convolution (CWE-190 / CWE-191 / CWE-787)**<br>`Source/FilteringFunctions/arm_conv_partial_*.c` (all 9 files): ① `(firstIndex + numPoints) > (srcALen + (srcBLen - 1U))` wraps `firstIndex + numPoints` and underflows `srcBLen - 1U` when `srcBLen == 0` (plus missing `srcALen == 0`), bypassing `ARM_MATH_ARGUMENT_ERROR`; ② 4 non-DSP loops `i <= (firstIndex + numPoints - 1)` underflow to `UINT32_MAX` on `firstIndex == 0, numPoints == 0` causing unbounded OOB writes | [PR #426](https://github.com/ARM-software/CMSIS-DSP/pull/426) |
+| **Total (18 Projects · 57 Proposals)** | **101** | **3 Merged · 5 Approved**<br><sub>2026-12-29 ~ 12-31</sub> | Covers OOB read/write, double free, integer wrap/underflow/UB, signed-to-unsigned copy/alloc overflow, NULL deref & leaks, protocol/RPC/TCP/MQTT-SN/URI/GPT/USB framing & parsing, DSP matrix/convolution/trig/sorting defects, PKCS#11 wrapper/PAL lifecycle bugs, big-endian encoding, FSM & non-blocking state corruption, unacquired mutex release, broken assertions, EEPROM/FIFO data corruption & PSA crypto context leaks | 57 Public PRs / Issues |
 
 ---
 
