@@ -8,11 +8,12 @@
   <img alt="Projects" src="https://img.shields.io/badge/Flagship%20Projects-12-0969da?style=flat-square" />
   <img alt="Submissions" src="https://img.shields.io/badge/Public%20PRs%20%2F%20Issues-38-1f883d?style=flat-square" />
   <img alt="Independent Defects" src="https://img.shields.io/badge/Independent%20Defects-67-cf222e?style=flat-square" />
+  <img alt="Discovery Window" src="https://img.shields.io/badge/Discovery%20Window-3%20Days%20(2026--12--29~31)-bf8700?style=flat-square" />
   <img alt="Merged" src="https://img.shields.io/badge/Upstream%20Merged-3-8250df?style=flat-square" />
   <img alt="Maintainer Approved" src="https://img.shields.io/badge/Maintainer%20Approved-4-1a7f37?style=flat-square" />
 </p>
 
-A public, verifiable registry of real-world defects discovered on unmodified upstream open-source embedded RTOSes, protocol stacks, filesystems, and firmware libraries.
+A public, verifiable registry of **67 real-world defects discovered in just 3 days (`2026-12-29` – `2026-12-31`)** across **12 flagship open-source embedded RTOSes, protocol stacks, filesystems, and firmware libraries** (unmodified upstream repositories).
 
 - **Evidence Standard**: Every entry links directly to a public upstream Pull Request or Issue with concrete root-cause analysis and minimal reproducers/unit tests. Multi-defect PRs are itemized (`①②③`) and counted strictly by independent defect.
 - **Classification**: Defects are categorized using **MITRE CWE** alongside standard high-assurance embedded software defect classes (memory safety, integer overflow/underflow & UB, concurrency/state-machine logic, protocol/storage parsing, resource lifecycle, and cryptographic API compliance).
@@ -46,7 +47,7 @@ A public, verifiable registry of real-world defects discovered on unmodified ups
 
 ## Verified Public Defect Registry
 
-| Project | # | Status & Timeline | Defect Class & Itemized Root Causes | Links |
+| Project | # | Status & Found | Defect Class & Itemized Root Causes | Links |
 | :--- | :---: | :---: | :--- | :--- |
 | **Eclipse ThreadX**<br>`eclipse-threadx/threadx` | **1** | **Merged**<br><sub>Found 2026-12-31</sub> | **Unchecked Failure / NULL Deref / Double Delete (CWE-252 / CWE-476 / CWE-415)**<br>① `_txm_module_manager_stop()` (`txm_module_manager_stop.c`) ignores `_txm_module_manager_thread_create()` failure and unconditionally terminates/deletes an uncreated or already deleted stop thread | [PR #955](https://github.com/eclipse-threadx/threadx/pull/955) |
 | **Eclipse ThreadX**<br>`eclipse-threadx/threadx` | **1** | **Merged**<br><sub>Found 2026-12-31</sub> | **Error-Path Kernel Stack Memory Leak (CWE-401)**<br>① `_txm_module_manager_start()` (`txm_module_manager_start.c`) leaks the allocated user-mode kernel stack attached to `txm_module_instance_object_list_head` when callback thread creation fails | [PR #956](https://github.com/eclipse-threadx/threadx/pull/956) |
