@@ -31,7 +31,7 @@
 | 项目 | 领域 | 公开提案数 | 独立缺陷数 | 上游最新进展 |
 | :--- | :--- | :---: | :---: | :--- |
 | **Apache NuttX** (`apache/nuttx`) | POSIX 嵌入式 RTOS | 10 | **24** | **已批准 1 项**（`#24555`），9 项 PR 审阅中 |
-| **RIOT-OS** (`RIOT-OS/RIOT`) | 物联网 / MCU RTOS | 6 | **11** | **已合入 1 项**（`#23411`），5 项 PR 审阅中 |
+| **RIOT-OS** (`RIOT-OS/RIOT`) | 物联网 / MCU RTOS | 6 | **11** | **已合入 1 项**（`#23411`），**已获批准 1 项**（`#23407`），4 项 PR 审阅中 |
 | **libcoap** (`obgm/libcoap`) | CoAP / 物联网协议栈 | 5 | **8** | 5 项 PR 审阅中（`#2431`–`#2435`） |
 | **ARM CMSIS-DSP** (`ARM-software/CMSIS-DSP`) | Cortex-M / Cortex-A 数字信号与数学计算库 | 4 | **8** | 4 项 PR 审阅中（`#423`–`#426`） |
 | **Zephyr RTOS** (`zephyrproject-rtos/zephyr`) | 高安全与物联网 RTOS | 5 | **7** | 2 项 Issue 维护者确认，3 项 PR 审阅中 |
@@ -45,7 +45,7 @@
 | **Eclipse ThreadX** (`eclipse-threadx/threadx`) | 安全认证 RTOS | 2 | **2** | **全部 2 项 PR 已合入**（`#955`、`#956`） |
 | **wolfMQTT** (`wolfSSL/wolfMQTT`) | 嵌入式 MQTT / MQTT-SN 协议栈 | 2 | **2** | 2 项 PR 审阅中（`#640`–`#641`，均附回归单测） |
 | **FreeRTOS-Plus-TCP** (`FreeRTOS/FreeRTOS-Plus-TCP`) | 嵌入式 TCP/IP 协议栈 | 1 | **2** | 1 项 PR 审阅中（附 5 项回归单测） |
-| **TinyUSB** (`hathach/tinyusb`) | 嵌入式 USB 协议栈 | 1 | **1** | **官方修复 PR `#4929` 已批准**（2 小时内采纳） |
+| **TinyUSB** (`hathach/tinyusb`) | 嵌入式 USB 协议栈 | 1 | **1** | 官方修复 PR `#4929` 审阅中（2 小时内采纳） |
 | **Mbed TLS** (`Mbed-TLS/mbedtls`) | TLS 与 PSA 密码学库 | 1 | **1** | 1 项 PR 审阅中（附 `ChangeLog.d`） |
 | **littlefs** (`littlefs-project/littlefs`) | 掉电安全 Flash 文件系统 | 1 | **1** | 1 项 Issue 与 1 项 PR 待审 |
 | **合计（18 个旗舰项目）** | **RTOS · DSP · AMP · ROS 2 · 协议栈 · 文件系统 · 密码库 · GUI** | **57** | **101** | **3 已合入 · 5 维护者批准 · 2 已确认** |
@@ -59,7 +59,7 @@
 | **Eclipse ThreadX** (`eclipse-threadx/threadx`) | **1** | **已合入 Merged**<br><sub>发现 2026-12-31</sub> | **模块停止线程创建失败未检查致空解引用/双删缺陷（CWE-252 / CWE-476 / CWE-415）**<br>① `common_modules/module_manager/src/txm_module_manager_stop.c` `_txm_module_manager_stop()` 丢弃 `_txm_module_manager_thread_create()` 失败返回值，随后无条件终止并删除未创建/已删线程 | [PR #955](https://github.com/eclipse-threadx/threadx/pull/955) |
 | **Eclipse ThreadX** (`eclipse-threadx/threadx`) | **1** | **已合入 Merged**<br><sub>发现 2026-12-31</sub> | **模块部分启动失败遗漏释放内核栈内存泄漏缺陷（CWE-401）**<br>① `common_modules/module_manager/src/txm_module_manager_start.c` `_txm_module_manager_start()` 在回调线程创建失败时未释放已挂入 `txm_module_instance_object_list_head` 的用户态内核栈 | [PR #956](https://github.com/eclipse-threadx/threadx/pull/956) |
 | **RIOT-OS** (`RIOT-OS/RIOT`) | **1** | **已合入 Merged**<br><sub>发现 2026-12-31</sub> | **条件断言误写赋值导致契约守卫失效（CWE-481）**<br>① `sys/suit/transport/worker.c:247` `suit_worker_trigger_prepared()` 将 `assert(buffer == _manifest_buf)` 误写为 `assert(buffer = _manifest_buf)`，因静态数组地址恒非空致断言永真且被宏括号屏蔽 `-Wparentheses` 告警 | [PR #23411](https://github.com/RIOT-OS/RIOT/pull/23411) |
-| **TinyUSB** (`hathach/tinyusb`) | **1** | **已批准 Approved**<br><sub>发现 2026-12-29</sub> | **缓冲区与队列边界缺陷（CWE-682）**<br>① `tu_fifo_discard_n()` 溢出覆写型 FIFO 未修正读指针导致残留旧数据（官方 2 小时内采纳并提交修复 PR `#4929`，已获批准） | [Issue #4926](https://github.com/hathach/tinyusb/issues/4926) · [官方 PR #4929](https://github.com/hathach/tinyusb/pull/4929) |
+| **TinyUSB** (`hathach/tinyusb`) | **1** | 审阅中<br><sub>发现 2026-12-29</sub> | **缓冲区与队列边界缺陷（CWE-682）**<br>① `tu_fifo_discard_n()` 溢出覆写型 FIFO 未修正读指针导致残留旧数据（官方 2 小时内采纳并提交修复 PR `#4929`，等待维护者审阅） | [Issue #4926](https://github.com/hathach/tinyusb/issues/4926) · [官方 PR #4929](https://github.com/hathach/tinyusb/pull/4929) |
 | **Contiki-NG** (`contiki-ng/contiki-ng`) | **1** | **已批准 Approved**<br><sub>发现 2026-12-30</sub> | **缓冲区越界读缺陷（CWE-125）**<br>① `stack_check_get_usage()` 两处循环先解引用 `*p` 再检查 `p < GET_STACK_ORIGIN()`，栈满时越界读栈顶外内存 | [PR #3381](https://github.com/contiki-ng/contiki-ng/pull/3381) |
 | **Contiki-NG** (`contiki-ng/contiki-ng`) | **1** | **已批准 Approved**<br><sub>发现 2026-12-30</sub> | **数值解析溢出校验失效缺陷（CWE-190 / CWE-252）**<br>① `aql-lexer.c` `next_real()` 误写 `if(long_value == 0 && errno != 0)`，对 `strtol()` `ERANGE` 溢出与空解析均失效 | [PR #3382](https://github.com/contiki-ng/contiki-ng/pull/3382) |
 | **Contiki-NG** (`contiki-ng/contiki-ng`) | **2** | **已批准 Approved**<br><sub>发现 2026-12-30</sub> | **格式化截断偏移越界与协议越界发包缺陷（CWE-125 / CWE-252）**<br>`coap-res-well-known-core.c` `ADD_STRING_IF_POSSIBLE`：① 未校验 `snprintf()` 截断返回值；② 未将 `bufpos` 限幅到 `preferred_size` 致 CoAP Block2 向外发送超长旧缓冲数据 | [PR #3383](https://github.com/contiki-ng/contiki-ng/pull/3383) |
@@ -83,7 +83,7 @@
 | **RIOT-OS** (`RIOT-OS/RIOT`) | **2** | 审阅中<br><sub>发现 2026-12-30</sub> | **认证加密解密长度下溢越界读与密钥残留缺陷（CWE-191 / CWE-125 / CWE-226）**<br>`sys/crypto/chacha20poly1305.c` `chacha20poly1305_decrypt()`：① 缺失 `cipherlen < 16` 校验致 `size_t` 下溢堆越界读；② 解密后未擦除栈上密钥上下文 `ctx`（附回归单测） | [PR #23404](https://github.com/RIOT-OS/RIOT/pull/23404) |
 | **RIOT-OS** (`RIOT-OS/RIOT`) | **2** | 审阅中<br><sub>发现 2026-12-30</sub> | **环形缓冲区边界加法回绕与回绕偏移差 2 字节缺陷（CWE-190 / CWE-125）**<br>`sys/chunked_ringbuffer/chunked_ringbuffer.c` `crb_peek_bytes()`：① `offset + len` 无符号加法回绕绕过边界检查；② 跨尾回绕 `start - buffer_end + 1` 偏移差 2 字节且构造越界指针（附回归单测） | [PR #23405](https://github.com/RIOT-OS/RIOT/pull/23405) |
 | **RIOT-OS** (`RIOT-OS/RIOT`) | **2** | 审阅中<br><sub>发现 2026-12-30</sub> | **CoAP 资源目录报文解析 4 处越界读缺陷（CWE-125）**<br>`sys/net/application_layer/cord/ep/cord_ep.c` `_on_discover()`：① 两处循环先解引用 `*start`/`*end` 再判 `< limit`；② 循环外未判 `>= limit` 解引用尾后 1 字节 | [PR #23406](https://github.com/RIOT-OS/RIOT/pull/23406) |
-| **RIOT-OS** (`RIOT-OS/RIOT`) | **1** | 审阅中<br><sub>发现 2026-12-30</sub> | **有符号最小负数取反未定义行为缺陷（CWE-190）**<br>① `sys/fmt/fmt.c` `fmt_s32_dfp()` 直接对 `int32_t` 执行 `-val`，当 `val == INT32_MIN`（`-2147483648`）时触发有符号整数溢出 UB | [PR #23407](https://github.com/RIOT-OS/RIOT/pull/23407) |
+| **RIOT-OS** (`RIOT-OS/RIOT`) | **1** | **已获批准 Approved**<br><sub>发现 2026-12-30</sub> | **有符号最小负数取反未定义行为缺陷（CWE-190）**<br>① `sys/fmt/fmt.c` `fmt_s32_dfp()` 直接对 `int32_t` 执行 `-val`，当 `val == INT32_MIN`（`-2147483648`）时触发有符号整数溢出 UB | [PR #23407](https://github.com/RIOT-OS/RIOT/pull/23407) |
 | **RIOT-OS** (`RIOT-OS/RIOT`) | **3** | 审阅中<br><sub>发现 2026-12-30</sub> | **EEPROM 注册表搬移差一损坏、空间加法回绕与冷启陈旧指针缺陷（CWE-193 / CWE-190 / CWE-908）**<br>`sys/eepreg/eepreg.c`：① `_move_data()` `len - count` 差一漏拷首字节并越界覆写 1 字节（删首项后 `"1234"` 变为 `"A234"`）；② `_new_entry()` `meta_len + data_len` 32 位回绕与 `uint8_t` 名称截断；③ `eepreg_write()` 初始化前读取陈旧 `reg_end` | [PR #23408](https://github.com/RIOT-OS/RIOT/pull/23408) |
 | **CANopenNode** (`CANopenNode/CANopenNode`) | **1** | 审阅中<br><sub>发现 2026-12-29</sub> | **数值计算与精度截断缺陷（CWE-681）**<br>① `CO_fifo_cpyTok2R64()` 误用单精度 `strtof()` 解析 64 位双精度浮点数 `REAL64` 致精度丢失与大数溢出 `+inf`（社区 7 小时内响应提交修复 PR `#681`） | [Issue #680](https://github.com/CANopenNode/CANopenNode/issues/680) · [PR #681](https://github.com/CANopenNode/CANopenNode/pull/681) |
 | **CANopenNode** (`CANopenNode/CANopenNode`) | **1** | 审阅中<br><sub>发现 2026-12-30</sub> | **协议解析与输入边界缺陷（CWE-670）**<br>① `CO_fifo_cpyTok2Hex`/`Vs`/`B64` 8 处 `CO_fifo_trimSpaces() \|\| (c == DELIM_COMMAND)` 短路顺序反转，注释换行后吞掉下一条命令 | [Issue #682](https://github.com/CANopenNode/CANopenNode/issues/682) · [PR #685](https://github.com/CANopenNode/CANopenNode/pull/685) |
