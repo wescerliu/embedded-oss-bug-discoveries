@@ -1,5 +1,7 @@
 # 嵌入式开源软件真实缺陷发现荣誉墙
 
+> **声明**：此荣誉墙中所有 BUG 均由本人研发的嵌入式软件测试验证解决方案**自动发现**。如需商务咨询或开源社区合作，欢迎私信（DM）、致信 [wescerliu@gmail.com](mailto:wescerliu@gmail.com) 或联系 X（Twitter）：[@LWescer89104](https://x.com/LWescer89104)。
+
 <p align="center">
   <a href="README.md">English</a> | <strong>简体中文</strong>
 </p>

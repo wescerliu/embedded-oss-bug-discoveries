@@ -1,5 +1,7 @@
 # Embedded Open-Source Bug Discoveries
 
+> **Note**: All bugs listed on this wall were **automatically discovered** by the embedded software testing & verification solution developed by the author. For business inquiries or open-source community collaboration, please DM, email [wescerliu@gmail.com](mailto:wescerliu@gmail.com), or reach out on X: [@LWescer89104](https://x.com/LWescer89104).
+
 <p align="center">
   <strong>English</strong> | <a href="README.zh-CN.md">简体中文</a>
 </p>
