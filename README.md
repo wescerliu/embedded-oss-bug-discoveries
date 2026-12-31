@@ -15,7 +15,7 @@
   <img alt="Maintainer Approved" src="https://img.shields.io/badge/Maintainer%20Approved-4-1a7f37?style=flat-square" />
 </p>
 
-A public, verifiable registry of **67 real-world defects discovered in just 3 days (`2026-12-29` – `2026-12-31`)** across **12 flagship open-source embedded RTOSes, protocol stacks, filesystems, and firmware libraries** (unmodified upstream repositories).
+A public, verifiable registry of **67 real-world defects discovered in just 3 days (`2026-12-29` – `2026-12-31`)** across **12 flagship open-source embedded RTOSes, protocol stacks, filesystems, and firmware libraries** (upstream mainline).
 
 - **Evidence Standard**: Every entry links directly to a public upstream Pull Request or Issue with concrete root-cause analysis and minimal reproducers/unit tests. Multi-defect PRs are itemized (`①②③`) and counted strictly by independent defect.
 - **Classification**: Defects are categorized using **MITRE CWE** alongside standard high-assurance embedded software defect classes (memory safety, integer overflow/underflow & UB, concurrency/state-machine logic, protocol/storage parsing, resource lifecycle, and cryptographic API compliance).
