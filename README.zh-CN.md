@@ -7,22 +7,22 @@
 </p>
 
 <p align="center">
-  <img alt="开源项目" src="https://img.shields.io/badge/%E8%A6%86%E7%9B%96%E6%97%97%E8%88%B0%E9%A1%B9%E7%9B%AE-12-0969da?style=flat-square" />
-  <img alt="公开提案" src="https://img.shields.io/badge/%E5%85%AC%E5%BC%80%20PR%20%2F%20Issue-38-1f883d?style=flat-square" />
-  <img alt="独立缺陷" src="https://img.shields.io/badge/%E7%8B%AC%E7%AB%8B%E7%9C%9F%E5%AE%9E%E7%BC%BA%E9%99%B7-67-cf222e?style=flat-square" />
+  <img alt="开源项目" src="https://img.shields.io/badge/%E8%A6%86%E7%9B%96%E6%97%97%E8%88%B0%E9%A1%B9%E7%9B%AE-13-0969da?style=flat-square" />
+  <img alt="公开提案" src="https://img.shields.io/badge/%E5%85%AC%E5%BC%80%20PR%20%2F%20Issue-43-1f883d?style=flat-square" />
+  <img alt="独立缺陷" src="https://img.shields.io/badge/%E7%8B%AC%E7%AB%8B%E7%9C%9F%E5%AE%9E%E7%BC%BA%E9%99%B7-75-cf222e?style=flat-square" />
   <img alt="发现周期" src="https://img.shields.io/badge/%E5%8F%91%E7%8E%B0%E5%91%A8%E6%9C%9F-3%E5%A4%A9%20(12--29~31)-bf8700?style=flat-square" />
   <img alt="上游已合入" src="https://img.shields.io/badge/%E4%B8%8A%E6%B8%B8%E5%B7%B2%E5%90%88%E5%85%A5%20Merged-3-8250df?style=flat-square" />
   <img alt="维护者批准" src="https://img.shields.io/badge/%E7%BB%B4%E6%8A%A4%E8%80%85%E5%B7%B2%E6%89%B9%E5%87%86%20Approved-5-1a7f37?style=flat-square" />
 </p>
 
-本仓库公开记录在 **3 天内（`2026-12-29` ~ `2026-12-31`）** 对 **12 个旗舰高可信与安全关键（Safety-Critical）开源项目最新主分支**自动发现并提交**精确最小修复与回归验证**的 **67 个独立真实缺陷**，全部直链上游公开 PR / Issue。
+本仓库公开记录在 **3 天内（`2026-12-29` ~ `2026-12-31`）** 对 **13 个旗舰高可信与安全关键（Safety-Critical）开源项目最新主分支**自动发现并提交**精确最小修复与回归验证**的 **75 个独立真实缺陷**，全部直链上游公开 PR / Issue。
 
-> **为什么这份实证具有代际说服力**：上述顶级开源库此前既经历了**传统静/动态分析工具多年的持续扫描**，也在**今年经历了多波 AI 驱动的开源社区集中挖掘**。在 72 小时内仍能自动化检出 67 个真实缺陷并给出可直接合入主线的精确最小修复，不仅表明高可信软件中依然存在大量未被暴露的深层隐患，也用公开可复核的真实案例实证了本方案相对传统方案与常规 AI 扫描的显著优越性。
+> **为什么这份实证具有代际说服力**：上述顶级开源库此前既经历了**传统静/动态分析工具多年的持续扫描**，也在**今年经历了多波 AI 驱动的开源社区集中挖掘**。在 72 小时内仍能自动化检出 75 个真实缺陷并给出可直接合入主线的精确最小修复，不仅表明高可信软件中依然存在大量未被暴露的深层隐患，也用公开可复核的真实案例实证了本方案相对传统方案与常规 AI 扫描的显著优越性。
 
 - **实证与精确最小修复口径（Co-TDD 基座）**：不止于缺陷检出——每条记录均附带代码级根因分析、最小复现/回归测试与面向主线合入标准的**精确最小修复补丁**，直链上游公开 PR / Issue；问题类型采用 **MITRE CWE + 高可信嵌入式工程通用缺陷分类**，多缺陷合一 PR 以 `①②③` 逐项拆分精确计数。
 - **负责任披露原则**：涉及安全敏感、正处于上游协调披露期的私有安全通告（Private Advisory / 待公开 CVE）**绝不提前录入本公开仓库**，仅待上游完成修复并正式公开后纳入“已公开安全通告”章节。
 
-> **实测战绩汇总**（截至 `2026-12-31`）：覆盖 **12 个**旗舰开源嵌入式项目 · 累计公开提交 **38 项**上游 PR / Issue · 实测确认 **67 个**独立真实缺陷（其中 **3 项 PR 已获上游合入 Merged**、**5 项 PR 已获核心维护者批准 Approved**、**2 项 Issue 获维护者复现确认**）。
+> **实测战绩汇总**（截至 `2026-12-31`）：覆盖 **13 个**旗舰开源嵌入式项目 · 累计公开提交 **43 项**上游 PR / Issue · 实测确认 **75 个**独立真实缺陷（其中 **3 项 PR 已获上游合入 Merged**、**5 项 PR 已获核心维护者批准 Approved**、**2 项 Issue 获维护者复现确认**）。
 
 ---
 
@@ -32,6 +32,7 @@
 | :--- | :--- | :---: | :---: | :--- |
 | **Apache NuttX** (`apache/nuttx`) | POSIX 嵌入式 RTOS | 10 | **24** | **已批准 1 项**（`#24555`），9 项 PR 审阅中 |
 | **RIOT-OS** (`RIOT-OS/RIOT`) | 物联网 / MCU RTOS | 6 | **11** | **已合入 1 项**（`#23411`），5 项 PR 审阅中 |
+| **libcoap** (`obgm/libcoap`) | CoAP / 物联网协议栈 | 5 | **8** | 5 项 PR 审阅中（`#2431`–`#2435`） |
 | **Zephyr RTOS** (`zephyrproject-rtos/zephyr`) | 高安全与物联网 RTOS | 5 | **7** | 2 项 Issue 维护者确认，3 项 PR 审阅中 |
 | **Eclipse Paho Embedded C** (`eclipse-paho/paho.mqtt.embedded-c`) | MQTT 协议栈 | 3 | **6** | 3 项 PR 与 2 项 Issue 待审 |
 | **CANopenNode** (`CANopenNode/CANopenNode`) | 工业总线 CANopen 协议栈 | 3 | **4** | 社区 7 小时内响应提交 PR `#681`，2 项 PR 待审 |
@@ -42,7 +43,7 @@
 | **TinyUSB** (`hathach/tinyusb`) | 嵌入式 USB 协议栈 | 1 | **1** | **官方修复 PR `#4929` 已批准**（2 小时内采纳） |
 | **Mbed TLS** (`Mbed-TLS/mbedtls`) | TLS 与 PSA 密码学库 | 1 | **1** | 1 项 PR 审阅中（附 `ChangeLog.d`） |
 | **littlefs** (`littlefs-project/littlefs`) | 掉电安全 Flash 文件系统 | 1 | **1** | 1 项 Issue 与 1 项 PR 待审 |
-| **合计（12 个旗舰项目）** | **RTOS · 协议栈 · 文件系统 · 密码库 · GUI** | **38** | **67** | **3 已合入 · 5 维护者批准 · 2 已确认** |
+| **合计（13 个旗舰项目）** | **RTOS · 协议栈 · 文件系统 · 密码库 · GUI** | **43** | **75** | **3 已合入 · 5 维护者批准 · 2 已确认** |
 
 ---
 
@@ -88,7 +89,12 @@
 | **Eclipse Paho Embedded C** (`eclipse-paho/paho.mqtt.embedded-c`) | **3** | 审阅中<br><sub>发现 2026-12-31</sub> | **有符号长度负值转无符号拷贝溢出、长度加法溢出与空指针未定义行为（CWE-195 / CWE-190 / CWE-476）**<br>`MQTTPacket/src/MQTTSerializePublish.c` `MQTTSerialize_publish()` / `MQTTSerialize_publishLength()`：① 负 `payloadlen` 绕过 `buflen` 校验并在 `memcpy()` 转为 `SIZE_MAX` 导致崩溃；② 大 `payloadlen` 触发 32 位有符号加法溢出绕过边界检查；③ `payload == NULL` 触发 `memcpy` 空指针解引用及零长 `memcpy(ptr, NULL, 0)` 未定义行为（兼容 MQTT v3.1.1 与 MQTTV5） | [PR #285](https://github.com/eclipse-paho/paho.mqtt.embedded-c/pull/285) |
 | **LVGL** (`lvgl/lvgl`) | **2** | 审阅中<br><sub>发现 2026-12-30</sub> | **异常路径内存泄漏与空指针解引用缺陷（CWE-401 / CWE-476）**<br>① `lv_checkbox_set_text()` `lv_realloc` 原地覆写致 OOM 泄漏；② `lv_keyboard_update_ctrl_map()` `lv_malloc` 未判空直接 `lv_memcpy` | [PR #11331](https://github.com/lvgl/lvgl/pull/11331) |
 | **LVGL** (`lvgl/lvgl`) | **2** | 审阅中<br><sub>发现 2026-12-30</sub> | **异常路径内存泄漏与空指针解引用缺陷（CWE-401 / CWE-476）**<br>① `lv_anim_timeline_add()` 先自增计数再原地 `lv_realloc` 且未判空；② `_lv_tree_class_create_node()` 先倍增容量再原地 `lv_realloc` 且未判空 | [PR #11332](https://github.com/lvgl/lvgl/pull/11332) |
-| **合计（12 个开源项目 · 38 项提案）** | **67** | **3 已合入 · 5 已批准**<br><sub>2026-12-29 ~ 12-31</sub> | 覆盖内存越界写/读、双重释放、整数回绕/下溢/UB、有符号转无符号拷贝溢出、空指针/泄漏、协议/分区/USB 解析、状态机守卫泄漏、断言赋值失效、EEPROM/FIFO 数据损坏与 PSA 加密上下文释放等核心嵌入式缺陷族 | 38 项上游 PR / Issue |
+| **libcoap** (`obgm/libcoap`) | **1** | 审阅中<br><sub>发现 2026-12-31</sub> | **代理转发错误路径未摘链回滚致资源泄漏与 `cache_key` 双重释放缺陷（CWE-401 / CWE-415）**<br>① `src/coap_proxy.c` `coap_proxy_forward_request_lkd()` 在 `proxy_req` 入链后遇错跳 `failed:` 未摘链释放亦未回滚 `proxy_cache->ref`，致僵尸节点/PDU 引用泄漏、清理期发出幽灵 `5.04` 响应并重复释放调用方持有的 `cache_key` | [PR #2431](https://github.com/obgm/libcoap/pull/2431) |
+| **libcoap** (`obgm/libcoap`) | **2** | 审阅中<br><sub>发现 2026-12-31</sub> | **Q-Block 区间删尾差一丢块与 OOM `sent_pdu` 空指针解引用缺陷（CWE-193 / CWE-476）**<br>`src/coap_block.c`：① `blocks_delete_entry()` 删尾块执行 `end--` 后误判 `begin == end` 整段删除，致 `[k, k+1]` 删 `k+1` 时静默丢失块 `k`；② `coap_block_delete_lg_xmit()` 在 `coap_add_data_large_internal()` 早期失败路径直接解引用为空的 `lg_xmit->sent_pdu` 并遗留悬垂 `pdu->lg_xmit` | [PR #2432](https://github.com/obgm/libcoap/pull/2432) |
+| **libcoap** (`obgm/libcoap`) | **1** | 审阅中<br><sub>发现 2026-12-31</sub> | **URI 点段检测百分号解码赋值错位缺陷（CWE-670）**<br>① `src/coap_uri.c` `coap_check_dots()` 两处将 `p = '.'` 误置于 `%2e`/`%2E` 判断之外，将合法字面段 `"%%2e"` 误判为 `".."` 导致前一级路径段被错误折叠 | [PR #2433](https://github.com/obgm/libcoap/pull/2433) |
+| **libcoap** (`obgm/libcoap`) | **2** | 审阅中<br><sub>发现 2026-12-31</sub> | **OOM 复位发包与 4.02 错误响应空指针解引用缺陷（CWE-476）**<br>`src/coap_net.c`：① `coap_send_rst_lkd()` 未判空 `request`，当 `coap_handle_dgram()` 中 `coap_pdu_init()` OOM 返回 NULL 时直接解引用 `request->type`；② `coap_new_error_response()` 在 `4.02` 分支无条件解引用可为空的 `opts` | [PR #2434](https://github.com/obgm/libcoap/pull/2434) |
+| **libcoap** (`obgm/libcoap`) | **2** | 审阅中<br><sub>发现 2026-12-31</sub> | **大端架构 `Hop-Limit` 选项编码错误与默认宏误用缺陷（CWE-198 / CWE-704）**<br>① `src/coap_pdu.c` `coap_add_option_internal()` 将 `size_t` 强转为 `(uint8_t *)` 写入 1 字节且误用 `COAP_OPTION_HOP_LIMIT` 替代 `COAP_DEFAULT_HOP_LIMIT`，大端序下恒编码为 `0`；② `src/coap_net.c` `prepend_508_ip()` 同类强转 `size_t` `255` 致大端序编码为 `0` | [PR #2435](https://github.com/obgm/libcoap/pull/2435) |
+| **合计（13 个开源项目 · 43 项提案）** | **75** | **3 已合入 · 5 已批准**<br><sub>2026-12-29 ~ 12-31</sub> | 覆盖内存越界写/读、双重释放、整数回绕/下溢/UB、有符号转无符号拷贝溢出、空指针/泄漏、协议/URI/分区/USB 解析、大端编码错误、状态机守卫泄漏、断言赋值失效、EEPROM/FIFO 数据损坏与 PSA 加密上下文释放等核心嵌入式缺陷族 | 43 项上游 PR / Issue |
 
 ---
 

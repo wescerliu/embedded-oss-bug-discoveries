@@ -7,23 +7,23 @@
 </p>
 
 <p align="center">
-  <img alt="Projects" src="https://img.shields.io/badge/Flagship%20Projects-12-0969da?style=flat-square" />
-  <img alt="Submissions" src="https://img.shields.io/badge/Public%20PRs%20%2F%20Issues-38-1f883d?style=flat-square" />
-  <img alt="Independent Defects" src="https://img.shields.io/badge/Independent%20Defects-67-cf222e?style=flat-square" />
+  <img alt="Projects" src="https://img.shields.io/badge/Flagship%20Projects-13-0969da?style=flat-square" />
+  <img alt="Submissions" src="https://img.shields.io/badge/Public%20PRs%20%2F%20Issues-43-1f883d?style=flat-square" />
+  <img alt="Independent Defects" src="https://img.shields.io/badge/Independent%20Defects-75-cf222e?style=flat-square" />
   <img alt="Discovery Window" src="https://img.shields.io/badge/Discovery%20Window-3%20Days%20(2026--12--29~31)-bf8700?style=flat-square" />
   <img alt="Merged" src="https://img.shields.io/badge/Upstream%20Merged-3-8250df?style=flat-square" />
   <img alt="Maintainer Approved" src="https://img.shields.io/badge/Maintainer%20Approved-5-1a7f37?style=flat-square" />
 </p>
 
-A public, verifiable registry of **67 real-world defects automatically discovered with surgical minimal fix PRs in just 3 days (`2026-12-29` – `2026-12-31`)** across **12 flagship safety-critical & high-assurance open-source projects** (upstream mainline).
+A public, verifiable registry of **75 real-world defects automatically discovered with surgical minimal fix PRs in just 3 days (`2026-12-29` – `2026-12-31`)** across **13 flagship safety-critical & high-assurance open-source projects** (upstream mainline).
 
-> **Why This Matters**: These flagship repositories have already undergone **years of continuous traditional static/dynamic scanning** as well as **multiple waves of AI-driven open-source security sweeps this year**. Uncovering 67 additional real defects with precision minimal fixes in 72 hours shows that critical unexposed vulnerabilities remain widespread in high-assurance software — and provides direct, reproducible proof of our solution's superiority over conventional approaches.
+> **Why This Matters**: These flagship repositories have already undergone **years of continuous traditional static/dynamic scanning** as well as **multiple waves of AI-driven open-source security sweeps this year**. Uncovering 75 additional real defects with precision minimal fixes in 72 hours shows that critical unexposed vulnerabilities remain widespread in high-assurance software — and provides direct, reproducible proof of our solution's superiority over conventional approaches.
 
 - **Evidence & Fix Standard (Co-TDD Foundation)**: Every entry links directly to a public upstream Pull Request or Issue providing root-cause analysis, minimal reproducers/regression unit tests, and **precision minimal patches** ready for upstream merge. Multi-defect PRs are itemized (`①②③`) and counted strictly by independent defect.
 - **Classification**: Defects are categorized using **MITRE CWE** alongside standard high-assurance embedded software defect classes (memory safety, integer overflow/underflow & UB, concurrency/state-machine logic, protocol/storage parsing, resource lifecycle, and cryptographic API compliance).
 - **Responsible Disclosure**: Security-sensitive vulnerabilities reported under coordinated disclosure (private security advisories or pending CVEs) are **strictly excluded** from this repository until upstream maintainers publish an official fix and advisory.
 
-> 🇨🇳 **中文读者**：完整中文版荣誉墙请直接查看 **[README.zh-CN.md](README.zh-CN.md)**（涵盖全部 12 个开源嵌入式项目、38 项公开提案、67 个独立真实缺陷及实时合入状态）。
+> 🇨🇳 **中文读者**：完整中文版荣誉墙请直接查看 **[README.zh-CN.md](README.zh-CN.md)**（涵盖全部 13 个开源嵌入式项目、43 项公开提案、75 个独立真实缺陷及实时合入状态）。
 
 ---
 
@@ -35,6 +35,7 @@ A public, verifiable registry of **67 real-world defects automatically discovere
 | :--- | :--- | :---: | :---: | :--- |
 | **Apache NuttX** (`apache/nuttx`) | POSIX Embedded RTOS | 10 | **24** | **1 Approved** (`#24555`), 9 PRs under review |
 | **RIOT-OS** (`RIOT-OS/RIOT`) | IoT / MCU RTOS | 6 | **11** | **1 Merged** (`#23411`), 5 PRs under review |
+| **libcoap** (`obgm/libcoap`) | CoAP / IoT Protocol Library | 5 | **8** | 5 PRs under review (`#2431`–`#2435`) |
 | **Zephyr RTOS** (`zephyrproject-rtos/zephyr`) | Safety & IoT RTOS | 5 | **7** | 2 Issues maintainer-confirmed, 3 PRs under review |
 | **Eclipse Paho Embedded C** (`eclipse-paho/paho.mqtt.embedded-c`) | MQTT Protocol Stack | 3 | **6** | 3 PRs & 2 Issues open |
 | **CANopenNode** (`CANopenNode/CANopenNode`) | Industrial CANopen Stack | 3 | **4** | Community fix PR `#681` opened within 7h; 2 PRs open |
@@ -45,7 +46,7 @@ A public, verifiable registry of **67 real-world defects automatically discovere
 | **TinyUSB** (`hathach/tinyusb`) | Embedded USB Stack | 1 | **1** | **Maintainer Fix PR `#4929` Approved** (opened within 2h) |
 | **Mbed TLS** (`Mbed-TLS/mbedtls`) | TLS & PSA Crypto Library | 1 | **1** | 1 PR open (with ChangeLog entry) |
 | **littlefs** (`littlefs-project/littlefs`) | Fail-Safe Flash Filesystem | 1 | **1** | 1 Issue & 1 PR open |
-| **Total (12 Flagship Projects)** | **RTOS · Protocol · FS · Crypto · UI** | **38** | **67** | **3 Merged · 5 Maintainer-Approved · 2 Confirmed** |
+| **Total (13 Flagship Projects)** | **RTOS · Protocol · FS · Crypto · UI** | **43** | **75** | **3 Merged · 5 Maintainer-Approved · 2 Confirmed** |
 
 ---
 
@@ -91,7 +92,12 @@ A public, verifiable registry of **67 real-world defects automatically discovere
 | **Eclipse Paho Embedded C**<br>`eclipse-paho/paho.mqtt.embedded-c` | **3** | Under Review<br><sub>Found 2026-12-31</sub> | **Negative Length Sign Conversion, Signed Length Overflow & NULL `memcpy` UB (CWE-195 / CWE-190 / CWE-476)**<br>`MQTTSerialize_publish()` / `MQTTSerialize_publishLength()`: ① negative `payloadlen` bypasses `buflen` check and converts to `SIZE_MAX` in `memcpy()`; ② large `payloadlen` triggers 32-bit signed addition overflow bypassing bounds; ③ `payload == NULL` triggers NULL deref and zero-length `memcpy(ptr, NULL, 0)` UB (MQTT v3.1.1 & MQTTV5) | [PR #285](https://github.com/eclipse-paho/paho.mqtt.embedded-c/pull/285) |
 | **LVGL**<br>`lvgl/lvgl` | **2** | Under Review<br><sub>Found 2026-12-30</sub> | **OOM `realloc` Pointer Overwrite Leak & Unchecked `malloc` NULL Deref (CWE-401 / CWE-476)**<br>① `lv_checkbox_set_text()` overwrites original pointer with `lv_realloc()` result leaking memory on OOM; ② `lv_keyboard_update_ctrl_map()` passes unchecked `lv_malloc()` result directly to `lv_memcpy()` | [PR #11331](https://github.com/lvgl/lvgl/pull/11331) |
 | **LVGL**<br>`lvgl/lvgl` | **2** | Under Review<br><sub>Found 2026-12-30</sub> | **State Corruption Before OOM `realloc` & Unchecked NULL Deref (CWE-401 / CWE-476)**<br>① `lv_anim_timeline_add()` increments count before in-place unchecked `lv_realloc()`; ② `_lv_tree_class_create_node()` doubles capacity before in-place unchecked `lv_realloc()` | [PR #11332](https://github.com/lvgl/lvgl/pull/11332) |
-| **Total (12 Projects · 38 Proposals)** | **67** | **3 Merged · 5 Approved**<br><sub>2026-12-29 ~ 12-31</sub> | Covers OOB read/write, double free, integer wrap/underflow/UB, signed-to-unsigned copy overflow, NULL deref & leaks, protocol/GPT/USB parsing, FSM guard leaks, broken assertions, EEPROM/FIFO data corruption & PSA crypto context leaks | 38 Public PRs / Issues |
+| **libcoap**<br>`obgm/libcoap` | **1** | Under Review<br><sub>Found 2026-12-31</sub> | **Error-Path Orphaned Proxy Request Leak & `cache_key` Ownership Conflict (CWE-401 / CWE-415)**<br>① `coap_proxy_forward_request_lkd()` (`src/coap_proxy.c`) fails to unwind newly prepended `proxy_req` and `proxy_cache->ref` on `failed:`, leaking resources, emitting a spurious `5.04` on cleanup, and double-freeing caller-owned `cache_key` | [PR #2431](https://github.com/obgm/libcoap/pull/2431) |
+| **libcoap**<br>`obgm/libcoap` | **2** | Under Review<br><sub>Found 2026-12-31</sub> | **Q-Block Range Off-by-One Deletion & OOM NULL `sent_pdu` Deref (CWE-193 / CWE-476)**<br>`src/coap_block.c`: ① `blocks_delete_entry()` deletes the whole inclusive `[k, k+1]` range after `end--` drops `k+1`, silently losing block `k`; ② `coap_block_delete_lg_xmit()` dereferences NULL `lg_xmit->sent_pdu` on early `coap_add_data_large_internal()` failure and leaves `pdu->lg_xmit` dangling | [PR #2432](https://github.com/obgm/libcoap/pull/2432) |
+| **libcoap**<br>`obgm/libcoap` | **1** | Under Review<br><sub>Found 2026-12-31</sub> | **Misplaced Percent-Decoding Assignment in Dot-Segment Check (CWE-670)**<br>① `coap_check_dots()` (`src/coap_uri.c`) assigns `p = '.'` outside the `%2e`/`%2E` check, misclassifying literal `"%%2e"` as `".."` and collapsing the preceding URI path segment | [PR #2433](https://github.com/obgm/libcoap/pull/2433) |
+| **libcoap**<br>`obgm/libcoap` | **2** | Under Review<br><sub>Found 2026-12-31</sub> | **Missing NULL Checks on OOM RST & 4.02 Error Response Paths (CWE-476)**<br>`src/coap_net.c`: ① `coap_send_rst_lkd()` dereferences `request->type` when `coap_handle_dgram()` jumps to `error:` after `coap_pdu_init()` returns NULL; ② `coap_new_error_response()` dereferences NULL `opts` in its `4.02` branch | [PR #2434](https://github.com/obgm/libcoap/pull/2434) |
+| **libcoap**<br>`obgm/libcoap` | **2** | Under Review<br><sub>Found 2026-12-31</sub> | **Big-Endian `Hop-Limit` Option Encoding & Wrong Default Macro (CWE-198 / CWE-704)**<br>① `coap_add_option_internal()` (`src/coap_pdu.c`) passes `(uint8_t *)&hop_limit` from a `size_t` initialized to `COAP_OPTION_HOP_LIMIT` instead of `COAP_DEFAULT_HOP_LIMIT`, encoding `0` on big-endian hosts; ② `prepend_508_ip()` (`src/coap_net.c`) likewise casts `size_t` `255` to `(uint8_t *)` | [PR #2435](https://github.com/obgm/libcoap/pull/2435) |
+| **Total (13 Projects · 43 Proposals)** | **75** | **3 Merged · 5 Approved**<br><sub>2026-12-29 ~ 12-31</sub> | Covers OOB read/write, double free, integer wrap/underflow/UB, signed-to-unsigned copy overflow, NULL deref & leaks, protocol/URI/GPT/USB parsing, big-endian encoding, FSM guard leaks, broken assertions, EEPROM/FIFO data corruption & PSA crypto context leaks | 43 Public PRs / Issues |
 
 ---
 
