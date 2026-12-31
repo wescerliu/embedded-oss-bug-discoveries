@@ -12,7 +12,7 @@
   <img alt="Independent Defects" src="https://img.shields.io/badge/Independent%20Defects-67-cf222e?style=flat-square" />
   <img alt="Discovery Window" src="https://img.shields.io/badge/Discovery%20Window-3%20Days%20(2026--12--29~31)-bf8700?style=flat-square" />
   <img alt="Merged" src="https://img.shields.io/badge/Upstream%20Merged-3-8250df?style=flat-square" />
-  <img alt="Maintainer Approved" src="https://img.shields.io/badge/Maintainer%20Approved-4-1a7f37?style=flat-square" />
+  <img alt="Maintainer Approved" src="https://img.shields.io/badge/Maintainer%20Approved-5-1a7f37?style=flat-square" />
 </p>
 
 A public, verifiable registry of **67 real-world defects discovered in just 3 days (`2026-12-29` – `2026-12-31`)** across **12 flagship open-source embedded RTOSes, protocol stacks, filesystems, and firmware libraries** (upstream mainline).
@@ -31,7 +31,7 @@ A public, verifiable registry of **67 real-world defects discovered in just 3 da
 
 | Project | Domain | Public Proposals | Independent Defects | Upstream Status Highlights |
 | :--- | :--- | :---: | :---: | :--- |
-| **Apache NuttX** (`apache/nuttx`) | POSIX Embedded RTOS | 10 | **24** | 10 PRs under review |
+| **Apache NuttX** (`apache/nuttx`) | POSIX Embedded RTOS | 10 | **24** | **1 Approved** (`#24555`), 9 PRs under review |
 | **RIOT-OS** (`RIOT-OS/RIOT`) | IoT / MCU RTOS | 6 | **11** | **1 Merged** (`#23411`), 5 PRs under review |
 | **Zephyr RTOS** (`zephyrproject-rtos/zephyr`) | Safety & IoT RTOS | 5 | **7** | 2 Issues maintainer-confirmed, 3 PRs under review |
 | **Eclipse Paho Embedded C** (`eclipse-paho/paho.mqtt.embedded-c`) | MQTT Protocol Stack | 3 | **6** | 3 PRs & 2 Issues open |
@@ -43,7 +43,7 @@ A public, verifiable registry of **67 real-world defects discovered in just 3 da
 | **TinyUSB** (`hathach/tinyusb`) | Embedded USB Stack | 1 | **1** | **Maintainer Fix PR `#4929` Approved** (opened within 2h) |
 | **Mbed TLS** (`Mbed-TLS/mbedtls`) | TLS & PSA Crypto Library | 1 | **1** | 1 PR open (with ChangeLog entry) |
 | **littlefs** (`littlefs-project/littlefs`) | Fail-Safe Flash Filesystem | 1 | **1** | 1 Issue & 1 PR open |
-| **Total (12 Flagship Projects)** | **RTOS · Protocol · FS · Crypto · UI** | **38** | **67** | **3 Merged · 4 Maintainer-Approved · 2 Confirmed** |
+| **Total (12 Flagship Projects)** | **RTOS · Protocol · FS · Crypto · UI** | **38** | **67** | **3 Merged · 5 Maintainer-Approved · 2 Confirmed** |
 
 ---
 
@@ -64,7 +64,7 @@ A public, verifiable registry of **67 real-world defects discovered in just 3 da
 | **Zephyr RTOS**<br>`zephyrproject-rtos/zephyr` | **1** | Under Review<br><sub>Found 2026-12-30</sub> | **Buffer Capacity Multiplication Overflow (CWE-190 / CWE-787)**<br>① `bin2hex()` (`lib/utils/hex.c`) checks `(buflen * 2U) + 1U`, allowing huge `buflen` to wrap around and bypass output buffer bounds | [PR #131274](https://github.com/zephyrproject-rtos/zephyr/pull/131274) |
 | **Zephyr RTOS**<br>`zephyrproject-rtos/zephyr` | **2** | Under Review<br><sub>Found 2026-12-30</sub> | **HTTP OTA `Content-Range` Integer & Interval Validation (CWE-190 / CWE-20)**<br>`subsys/mgmt/fota_http/fota_http.c` (`parse_content_range()`): ① lacks negative-sign/whitespace/`ERANGE`/non-digit checks causing wrap to `SIZE_MAX`; ② lacks `start <= range_end < total` consistency validation | [PR #131290](https://github.com/zephyrproject-rtos/zephyr/pull/131290) |
 | **Apache NuttX**<br>`apache/nuttx` | **2** | Under Review<br><sub>Found 2026-12-30</sub> | **Port Narrowing Truncation & Empty-String Acceptance (CWE-681 / CWE-20)**<br>`libs/libc/netdb/lib_getaddrinfo.c`: ① narrows 64-bit `strtol()` to 32-bit `int port` before checking `0..65535` (LP64 `"4294967376"` becomes port `80`); ② accepts `""` and `"-0"` as port `0` | [PR #24554](https://github.com/apache/nuttx/pull/24554) |
-| **Apache NuttX**<br>`apache/nuttx` | **3** | Under Review<br><sub>Found 2026-12-30</sub> | **Multi-Site Buffer Overwrite & Zero-Size Underflow (CWE-787 / CWE-191)**<br>`libs/libc/stream/lib_libbsprintf.c` (`lib_bsprintf()`): ① `%s` writes 8-byte pointer before bounds check; ② `%*` omits bounds check; ③ `size == 0` underflows `size - 1`, bypassing all bounds | [PR #24555](https://github.com/apache/nuttx/pull/24555) |
+| **Apache NuttX**<br>`apache/nuttx` | **3** | **Approved**<br><sub>Found 2026-12-30</sub> | **Multi-Site Buffer Overwrite & Zero-Size Underflow (CWE-787 / CWE-191)**<br>`libs/libc/stream/lib_libbsprintf.c` (`lib_bsprintf()`): ① `%s` writes 8-byte pointer before bounds check; ② `%*` omits bounds check; ③ `size == 0` underflows `size - 1`, bypassing all bounds | [PR #24555](https://github.com/apache/nuttx/pull/24555) |
 | **Apache NuttX**<br>`apache/nuttx` | **3** | Under Review<br><sub>Found 2026-12-30</sub> | **Kernel Trace Driver Stack Buffer Overwrites (CWE-121 / CWE-787)**<br>`drivers/note/note_driver.c` (`note_driver_vprintf_ip()`): ① `NOTE_PRINTF_UINT32`, ② `NOTE_PRINTF_DOUBLE`, and ③ `NOTE_PRINTF_STRING` all write into `var` before verifying remaining buffer capacity | [PR #24556](https://github.com/apache/nuttx/pull/24556) |
 | **Apache NuttX**<br>`apache/nuttx` | **3** | Under Review<br><sub>Found 2026-12-30</sub> | **NAND OOB Arithmetic Wrap, Underflow & Unbounded Write (CWE-191 / CWE-787)**<br>`drivers/mtd/mtd_nandscheme.c` (`nandscheme_build4096()`): ① `eccoffset + eccsize` unsigned wrap; ② small OOB `sparesize - eccsize - 2` underflows to 254; ③ large OOB fails to cap `xbytepos[78]` | [PR #24559](https://github.com/apache/nuttx/pull/24559) |
 | **Apache NuttX**<br>`apache/nuttx` | **3** | Under Review<br><sub>Found 2026-12-30</sub> | **Memory Stream Zero-Length Underflow & Capacity Wrap (CWE-191 / CWE-787 / CWE-190)**<br>`lib_memoutstream.c` & `lib_memsostream.c`: ① `buflen == 0` underflows `buflen - 1` and writes OOB at `buffer[0]`; ② `memsostream_puts()` double-decrements returning `-1`; ③ `offset + len + 1` wraps | [PR #24561](https://github.com/apache/nuttx/pull/24561) |
@@ -89,7 +89,7 @@ A public, verifiable registry of **67 real-world defects discovered in just 3 da
 | **Eclipse Paho Embedded C**<br>`eclipse-paho/paho.mqtt.embedded-c` | **3** | Under Review<br><sub>Found 2026-12-31</sub> | **Negative Length Sign Conversion, Signed Length Overflow & NULL `memcpy` UB (CWE-195 / CWE-190 / CWE-476)**<br>`MQTTSerialize_publish()` / `MQTTSerialize_publishLength()`: ① negative `payloadlen` bypasses `buflen` check and converts to `SIZE_MAX` in `memcpy()`; ② large `payloadlen` triggers 32-bit signed addition overflow bypassing bounds; ③ `payload == NULL` triggers NULL deref and zero-length `memcpy(ptr, NULL, 0)` UB (MQTT v3.1.1 & MQTTV5) | [PR #285](https://github.com/eclipse-paho/paho.mqtt.embedded-c/pull/285) |
 | **LVGL**<br>`lvgl/lvgl` | **2** | Under Review<br><sub>Found 2026-12-30</sub> | **OOM `realloc` Pointer Overwrite Leak & Unchecked `malloc` NULL Deref (CWE-401 / CWE-476)**<br>① `lv_checkbox_set_text()` overwrites original pointer with `lv_realloc()` result leaking memory on OOM; ② `lv_keyboard_update_ctrl_map()` passes unchecked `lv_malloc()` result directly to `lv_memcpy()` | [PR #11331](https://github.com/lvgl/lvgl/pull/11331) |
 | **LVGL**<br>`lvgl/lvgl` | **2** | Under Review<br><sub>Found 2026-12-30</sub> | **State Corruption Before OOM `realloc` & Unchecked NULL Deref (CWE-401 / CWE-476)**<br>① `lv_anim_timeline_add()` increments count before in-place unchecked `lv_realloc()`; ② `_lv_tree_class_create_node()` doubles capacity before in-place unchecked `lv_realloc()` | [PR #11332](https://github.com/lvgl/lvgl/pull/11332) |
-| **Total (12 Projects · 38 Proposals)** | **67** | **3 Merged · 4 Approved**<br><sub>2026-12-29 ~ 12-31</sub> | Covers OOB read/write, double free, integer wrap/underflow/UB, signed-to-unsigned copy overflow, NULL deref & leaks, protocol/GPT/USB parsing, FSM guard leaks, broken assertions, EEPROM/FIFO data corruption & PSA crypto context leaks | 38 Public PRs / Issues |
+| **Total (12 Projects · 38 Proposals)** | **67** | **3 Merged · 5 Approved**<br><sub>2026-12-29 ~ 12-31</sub> | Covers OOB read/write, double free, integer wrap/underflow/UB, signed-to-unsigned copy overflow, NULL deref & leaks, protocol/GPT/USB parsing, FSM guard leaks, broken assertions, EEPROM/FIFO data corruption & PSA crypto context leaks | 38 Public PRs / Issues |
 
 ---
 
