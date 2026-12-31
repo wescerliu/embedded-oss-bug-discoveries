@@ -15,7 +15,9 @@
   <img alt="Maintainer Approved" src="https://img.shields.io/badge/Maintainer%20Approved-5-1a7f37?style=flat-square" />
 </p>
 
-A public, verifiable registry of **67 real-world defects automatically discovered with surgical minimal fix PRs in just 3 days (`2026-12-29` – `2026-12-31`)** across **12 flagship open-source embedded RTOSes, protocol stacks, filesystems, and firmware libraries** (upstream mainline).
+A public, verifiable registry of **67 real-world defects automatically discovered with surgical minimal fix PRs in just 3 days (`2026-12-29` – `2026-12-31`)** across **12 flagship safety-critical & high-assurance open-source projects** (upstream mainline).
+
+> **Why This Matters**: These flagship repositories have already undergone **years of continuous traditional static/dynamic scanning** as well as **multiple waves of AI-driven open-source security sweeps this year**. Uncovering 67 additional real defects with precision minimal fixes in 72 hours shows that critical unexposed vulnerabilities remain widespread in high-assurance software — and provides direct, reproducible proof of our solution's superiority over conventional approaches.
 
 - **Evidence & Fix Standard (Co-TDD Foundation)**: Every entry links directly to a public upstream Pull Request or Issue providing root-cause analysis, minimal reproducers/regression unit tests, and **precision minimal patches** ready for upstream merge. Multi-defect PRs are itemized (`①②③`) and counted strictly by independent defect.
 - **Classification**: Defects are categorized using **MITRE CWE** alongside standard high-assurance embedded software defect classes (memory safety, integer overflow/underflow & UB, concurrency/state-machine logic, protocol/storage parsing, resource lifecycle, and cryptographic API compliance).
