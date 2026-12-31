@@ -7,23 +7,23 @@
 </p>
 
 <p align="center">
-  <img alt="Projects" src="https://img.shields.io/badge/Flagship%20Projects-13-0969da?style=flat-square" />
-  <img alt="Submissions" src="https://img.shields.io/badge/Public%20PRs%20%2F%20Issues-43-1f883d?style=flat-square" />
-  <img alt="Independent Defects" src="https://img.shields.io/badge/Independent%20Defects-75-cf222e?style=flat-square" />
+  <img alt="Projects" src="https://img.shields.io/badge/Flagship%20Projects-16-0969da?style=flat-square" />
+  <img alt="Submissions" src="https://img.shields.io/badge/Public%20PRs%20%2F%20Issues-51-1f883d?style=flat-square" />
+  <img alt="Independent Defects" src="https://img.shields.io/badge/Independent%20Defects-87-cf222e?style=flat-square" />
   <img alt="Discovery Window" src="https://img.shields.io/badge/Discovery%20Window-3%20Days%20(2026--12--29~31)-bf8700?style=flat-square" />
   <img alt="Merged" src="https://img.shields.io/badge/Upstream%20Merged-3-8250df?style=flat-square" />
   <img alt="Maintainer Approved" src="https://img.shields.io/badge/Maintainer%20Approved-5-1a7f37?style=flat-square" />
 </p>
 
-A public, verifiable registry of **75 real-world defects automatically discovered with surgical minimal fix PRs in just 3 days (`2026-12-29` – `2026-12-31`)** across **13 flagship safety-critical & high-assurance open-source projects** (upstream mainline).
+A public, verifiable registry of **87 real-world defects automatically discovered with surgical minimal fix PRs in just 3 days (`2026-12-29` – `2026-12-31`)** across **16 flagship safety-critical & high-assurance open-source projects** (upstream mainline).
 
-> **Why This Matters**: These flagship repositories have already undergone **years of continuous traditional static/dynamic scanning** as well as **multiple waves of AI-driven open-source security sweeps this year**. Uncovering 75 additional real defects with precision minimal fixes in 72 hours shows that critical unexposed vulnerabilities remain widespread in high-assurance software — and provides direct, reproducible proof of our solution's superiority over conventional approaches.
+> **Why This Matters**: These flagship repositories have already undergone **years of continuous traditional static/dynamic scanning** as well as **multiple waves of AI-driven open-source security sweeps this year**. Uncovering 87 additional real defects with precision minimal fixes in 72 hours shows that critical unexposed vulnerabilities remain widespread in high-assurance software — and provides direct, reproducible proof of our solution's superiority over conventional approaches.
 
 - **Evidence & Fix Standard (Co-TDD Foundation)**: Every entry links directly to a public upstream Pull Request or Issue providing root-cause analysis, minimal reproducers/regression unit tests, and **precision minimal patches** ready for upstream merge. Multi-defect PRs are itemized (`①②③`) and counted strictly by independent defect.
 - **Classification**: Defects are categorized using **MITRE CWE** alongside standard high-assurance embedded software defect classes (memory safety, integer overflow/underflow & UB, concurrency/state-machine logic, protocol/storage parsing, resource lifecycle, and cryptographic API compliance).
 - **Responsible Disclosure**: Security-sensitive vulnerabilities reported under coordinated disclosure (private security advisories or pending CVEs) are **strictly excluded** from this repository until upstream maintainers publish an official fix and advisory.
 
-> 🇨🇳 **中文读者**：完整中文版荣誉墙请直接查看 **[README.zh-CN.md](README.zh-CN.md)**（涵盖全部 13 个开源嵌入式项目、43 项公开提案、75 个独立真实缺陷及实时合入状态）。
+> 🇨🇳 **中文读者**：完整中文版荣誉墙请直接查看 **[README.zh-CN.md](README.zh-CN.md)**（涵盖全部 16 个开源嵌入式项目、51 项公开提案、87 个独立真实缺陷及实时合入状态）。
 
 ---
 
@@ -38,15 +38,18 @@ A public, verifiable registry of **75 real-world defects automatically discovere
 | **libcoap** (`obgm/libcoap`) | CoAP / IoT Protocol Library | 5 | **8** | 5 PRs under review (`#2431`–`#2435`) |
 | **Zephyr RTOS** (`zephyrproject-rtos/zephyr`) | Safety & IoT RTOS | 5 | **7** | 2 Issues maintainer-confirmed, 3 PRs under review |
 | **Eclipse Paho Embedded C** (`eclipse-paho/paho.mqtt.embedded-c`) | MQTT Protocol Stack | 3 | **6** | 3 PRs & 2 Issues open |
+| **OpenAMP** (`OpenAMP/open-amp`) | AMP RPMsg / VirtIO / Remoteproc | 3 | **6** | 3 PRs under review (`#725`–`#727`, checkpatch green) |
 | **CANopenNode** (`CANopenNode/CANopenNode`) | Industrial CANopen Stack | 3 | **4** | Community fix PR `#681` opened within 7h; 2 PRs open |
 | **Contiki-NG** (`contiki-ng/contiki-ng`) | Low-Power IoT OS | 3 | **4** | **3 Maintainer-Approved** (`#3381`, `#3382`, `#3383`) |
+| **Micro XRCE-DDS Client** (`eProsima/Micro-XRCE-DDS-Client`) | Embedded ROS 2 / micro-ROS DDS | 3 | **4** | 3 PRs under review (`#445`–`#447`, DCO green) |
 | **LVGL** (`lvgl/lvgl`) | Embedded Graphics Library | 2 | **4** | 2 PRs under active review |
 | **Eclipse ThreadX** (`eclipse-threadx/threadx`) | Safety-Certified RTOS | 2 | **2** | **2 Merged** (`#955`, `#956`) |
+| **wolfMQTT** (`wolfSSL/wolfMQTT`) | Embedded MQTT / MQTT-SN Stack | 2 | **2** | 2 PRs under review (`#640`–`#641`, with unit tests) |
 | **FreeRTOS-Plus-TCP** (`FreeRTOS/FreeRTOS-Plus-TCP`) | Embedded TCP/IP Stack | 1 | **2** | 1 PR open (with 5 unit tests) |
 | **TinyUSB** (`hathach/tinyusb`) | Embedded USB Stack | 1 | **1** | **Maintainer Fix PR `#4929` Approved** (opened within 2h) |
 | **Mbed TLS** (`Mbed-TLS/mbedtls`) | TLS & PSA Crypto Library | 1 | **1** | 1 PR open (with ChangeLog entry) |
 | **littlefs** (`littlefs-project/littlefs`) | Fail-Safe Flash Filesystem | 1 | **1** | 1 Issue & 1 PR open |
-| **Total (13 Flagship Projects)** | **RTOS · Protocol · FS · Crypto · UI** | **43** | **75** | **3 Merged · 5 Maintainer-Approved · 2 Confirmed** |
+| **Total (16 Flagship Projects)** | **RTOS · AMP · ROS 2 · Protocol · FS · Crypto · UI** | **51** | **87** | **3 Merged · 5 Maintainer-Approved · 2 Confirmed** |
 
 ---
 
@@ -97,7 +100,15 @@ A public, verifiable registry of **75 real-world defects automatically discovere
 | **libcoap**<br>`obgm/libcoap` | **1** | Under Review<br><sub>Found 2026-12-31</sub> | **Misplaced Percent-Decoding Assignment in Dot-Segment Check (CWE-670)**<br>① `coap_check_dots()` (`src/coap_uri.c`) assigns `p = '.'` outside the `%2e`/`%2E` check, misclassifying literal `"%%2e"` as `".."` and collapsing the preceding URI path segment | [PR #2433](https://github.com/obgm/libcoap/pull/2433) |
 | **libcoap**<br>`obgm/libcoap` | **2** | Under Review<br><sub>Found 2026-12-31</sub> | **Missing NULL Checks on OOM RST & 4.02 Error Response Paths (CWE-476)**<br>`src/coap_net.c`: ① `coap_send_rst_lkd()` dereferences `request->type` when `coap_handle_dgram()` jumps to `error:` after `coap_pdu_init()` returns NULL; ② `coap_new_error_response()` dereferences NULL `opts` in its `4.02` branch | [PR #2434](https://github.com/obgm/libcoap/pull/2434) |
 | **libcoap**<br>`obgm/libcoap` | **2** | Under Review<br><sub>Found 2026-12-31</sub> | **Big-Endian `Hop-Limit` Option Encoding & Wrong Default Macro (CWE-198 / CWE-704)**<br>① `coap_add_option_internal()` (`src/coap_pdu.c`) passes `(uint8_t *)&hop_limit` from a `size_t` initialized to `COAP_OPTION_HOP_LIMIT` instead of `COAP_DEFAULT_HOP_LIMIT`, encoding `0` on big-endian hosts; ② `prepend_508_ip()` (`src/coap_net.c`) likewise casts `size_t` `255` to `(uint8_t *)` | [PR #2435](https://github.com/obgm/libcoap/pull/2435) |
-| **Total (13 Projects · 43 Proposals)** | **75** | **3 Merged · 5 Approved**<br><sub>2026-12-29 ~ 12-31</sub> | Covers OOB read/write, double free, integer wrap/underflow/UB, signed-to-unsigned copy overflow, NULL deref & leaks, protocol/URI/GPT/USB parsing, big-endian encoding, FSM guard leaks, broken assertions, EEPROM/FIFO data corruption & PSA crypto context leaks | 43 Public PRs / Issues |
+| **OpenAMP**<br>`OpenAMP/open-amp` | **3** | Under Review<br><sub>Found 2026-12-31</sub> | **RPMsg RPC Reply Truncation, 1-Byte ID Read & NULL `memcpy` UB (CWE-131 / CWE-681 / CWE-476)**<br>`lib/service/rpmsg/rpc/rpmsg_rpc_server.c`: ① `rpmsg_rpc_server_send()` transmits `MAX_FUNC_ID_LEN + param_size` (4 bytes short of `id + status + params`), truncating every reply and causing 0-param error replies to be rejected by clients; ② `rpmsg_endpoint_server_cb()` reads `*buf` (1 byte) instead of 4-byte `uint32_t` RPC ID, breaking IDs `>= 256`; ③ dead `!ept` check instead of `!rpcs` and unconditional `memcpy(..., NULL, 0)` UB | [PR #725](https://github.com/OpenAMP/open-amp/pull/725) |
+| **OpenAMP**<br>`OpenAMP/open-amp` | **1** | Under Review<br><sub>Found 2026-12-31</sub> | **Unacquired Mutex Release & Init Leak on Error Path (CWE-764 / CWE-404)**<br>① `rpmsg_rpc_init()` (`lib/proxy/rpmsg_retarget.c`) calls `metal_mutex_release(&rpc->lock)` on an unacquired mutex instead of `metal_mutex_deinit(&rpc->lock)` when `rpmsg_create_ept()` fails | [PR #726](https://github.com/OpenAMP/open-amp/pull/726) |
+| **OpenAMP**<br>`OpenAMP/open-amp` | **2** | Under Review<br><sub>Found 2026-12-31</sub> | **Error Paths Returning Success & Dangling Output Pointer (CWE-252 / CWE-391 / CWE-416)**<br>`lib/remoteproc/remoteproc.c`: ① `remoteproc_load()` and `remoteproc_load_noblock()` return non-negative short-read counts or `0` on `store_ops->load()` short reads, `remoteproc_mmap()` failure (`!rsc_table \|\| !*io`), and `metal_io_block_read()` short reads; ② `remoteproc_load_noblock()` `error1:` releases `limg_info` without clearing `*img_info = NULL` | [PR #727](https://github.com/OpenAMP/open-amp/pull/727) |
+| **Micro XRCE-DDS Client**<br>`eProsima/Micro-XRCE-DDS-Client` | **2** | Under Review<br><sub>Found 2026-12-31</sub> | **Always-Zero `uint8_t >> 8` Shift & Wrong RPC Callback Args (CWE-682 / CWE-686)**<br>`src/c/profile/shared_memory/shared_memory.c` (`uxr_handle_shared_memory()`): ① reconstructs requester 16-bit `object_id.id` via `(entityKey[1] >> 8) + entityKey[0]` (always `0`), dropping all shared-memory RPC replies for `object_id.id >= 256`; ② passes `on_topic_args` instead of `on_request_args` and `on_reply_args` to RPC callbacks | [PR #445](https://github.com/eProsima/Micro-XRCE-DDS-Client/pull/445) |
+| **Micro XRCE-DDS Client**<br>`eProsima/Micro-XRCE-DDS-Client` | **1** | Under Review<br><sub>Found 2026-12-31</sub> | **TCP Partial 2-Byte Length-Prefix Resend Framing Corruption (CWE-670 / CWE-682)**<br>① `send_tcp_msg()` (`src/c/profile/transport/ip/tcp/tcp_transport.c`) retries a 1-byte partial write of the 2-byte length prefix from offset `0` with length `2`, duplicating prefix bytes on the wire and disconnecting the transport | [PR #446](https://github.com/eProsima/Micro-XRCE-DDS-Client/pull/446) |
+| **Micro XRCE-DDS Client**<br>`eProsima/Micro-XRCE-DDS-Client` | **1** | Under Review<br><sub>Found 2026-12-31</sub> | **Unbounded Cumulative Timeout Wait Ignoring `remaining_time` (CWE-670)**<br>① `uxr_run_session_until_one_status()` (`src/c/core/session/session.c`) computes `remaining_time` each iteration but passes full `timeout_ms` to `listen_message_reliably()`, exceeding the caller deadline when unrelated frames arrive | [PR #447](https://github.com/eProsima/Micro-XRCE-DDS-Client/pull/447) |
+| **wolfMQTT**<br>`wolfSSL/wolfMQTT` | **1** | Under Review<br><sub>Found 2026-12-31</sub> | **Unconditional `memcpy(dst, NULL, 0)` Undefined Behavior on Valid Empty Publish (CWE-476 / CWE-758)**<br>① `SN_Encode_Publish()` (`src/mqtt_sn_packet.c`) permits zero-length MQTT-SN publishes with `publish->buffer == NULL` yet unconditionally calls `XMEMCPY()` on `publish->buffer` (with regression unit test) | [PR #640](https://github.com/wolfSSL/wolfMQTT/pull/640) |
+| **wolfMQTT**<br>`wolfSSL/wolfMQTT` | **1** | Under Review<br><sub>Found 2026-12-31</sub> | **DTLS Non-Blocking Extended-Length Header Framing Corruption (CWE-670)**<br>① `SN_Packet_Read()` (`src/mqtt_sn_packet.c`) reads the second 2 bytes of an extended-length (`SN_PACKET_LEN_IND`) DTLS header without advancing `client->packet.stat` past `MQTT_PK_BEGIN`, overwriting `rx_buf[0..1]` on `MQTT_CODE_CONTINUE` resume (with non-blocking unit test) | [PR #641](https://github.com/wolfSSL/wolfMQTT/pull/641) |
+| **Total (16 Projects · 51 Proposals)** | **87** | **3 Merged · 5 Approved**<br><sub>2026-12-29 ~ 12-31</sub> | Covers OOB read/write, double free, integer wrap/underflow/UB, signed-to-unsigned copy overflow, NULL deref & leaks, protocol/RPC/TCP/MQTT-SN/URI/GPT/USB framing & parsing, big-endian encoding, FSM & non-blocking state corruption, unacquired mutex release, broken assertions, EEPROM/FIFO data corruption & PSA crypto context leaks | 51 Public PRs / Issues |
 
 ---
 
