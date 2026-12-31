@@ -1,6 +1,6 @@
 # Embedded Open-Source Bug Discoveries
 
-> **Note**: All bugs listed on this wall were **automatically discovered** by the embedded software testing & verification solution developed by the author. For business inquiries or open-source community collaboration, please DM, email [wescerliu@gmail.com](mailto:wescerliu@gmail.com), or reach out on X: [@LWescer89104](https://x.com/LWescer89104).
+> **Note**: All bugs listed on this wall were **automatically discovered, reproduced, and paired with surgical minimal fixes** by the embedded software testing & verification solution developed by the author — demonstrating the **discover → verify → minimal-fix** loop that serves as the foundational pillar of our **Co-TDD** (AI-Native R&D & Verification) paradigm. For business inquiries or open-source community collaboration, please DM, email [wescerliu@gmail.com](mailto:wescerliu@gmail.com), or reach out on X: [@LWescer89104](https://x.com/LWescer89104).
 
 <p align="center">
   <strong>English</strong> | <a href="README.zh-CN.md">简体中文</a>
@@ -15,9 +15,9 @@
   <img alt="Maintainer Approved" src="https://img.shields.io/badge/Maintainer%20Approved-5-1a7f37?style=flat-square" />
 </p>
 
-A public, verifiable registry of **67 real-world defects discovered in just 3 days (`2026-12-29` – `2026-12-31`)** across **12 flagship open-source embedded RTOSes, protocol stacks, filesystems, and firmware libraries** (upstream mainline).
+A public, verifiable registry of **67 real-world defects automatically discovered with surgical minimal fix PRs in just 3 days (`2026-12-29` – `2026-12-31`)** across **12 flagship open-source embedded RTOSes, protocol stacks, filesystems, and firmware libraries** (upstream mainline).
 
-- **Evidence Standard**: Every entry links directly to a public upstream Pull Request or Issue with concrete root-cause analysis and minimal reproducers/unit tests. Multi-defect PRs are itemized (`①②③`) and counted strictly by independent defect.
+- **Evidence & Fix Standard (Co-TDD Foundation)**: Every entry links directly to a public upstream Pull Request or Issue providing root-cause analysis, minimal reproducers/regression unit tests, and **precision minimal patches** ready for upstream merge. Multi-defect PRs are itemized (`①②③`) and counted strictly by independent defect.
 - **Classification**: Defects are categorized using **MITRE CWE** alongside standard high-assurance embedded software defect classes (memory safety, integer overflow/underflow & UB, concurrency/state-machine logic, protocol/storage parsing, resource lifecycle, and cryptographic API compliance).
 - **Responsible Disclosure**: Security-sensitive vulnerabilities reported under coordinated disclosure (private security advisories or pending CVEs) are **strictly excluded** from this repository until upstream maintainers publish an official fix and advisory.
 
