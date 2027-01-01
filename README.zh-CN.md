@@ -7,22 +7,22 @@
 </p>
 
 <p align="center">
-  <img alt="开源项目" src="https://img.shields.io/badge/%E8%A6%86%E7%9B%96%E6%97%97%E8%88%B0%E9%A1%B9%E7%9B%AE-18-0969da?style=flat-square" />
-  <img alt="公开提案" src="https://img.shields.io/badge/%E5%85%AC%E5%BC%80%20PR%20%2F%20Issue-56-1f883d?style=flat-square" />
-  <img alt="独立缺陷" src="https://img.shields.io/badge/%E7%8B%AC%E7%AB%8B%E7%9C%9F%E5%AE%9E%E7%BC%BA%E9%99%B7-100-cf222e?style=flat-square" />
-  <img alt="发现周期" src="https://img.shields.io/badge/%E5%8F%91%E7%8E%B0%E5%91%A8%E6%9C%9F-3%E5%A4%A9%20(12--29~31)-bf8700?style=flat-square" />
+  <img alt="开源项目" src="https://img.shields.io/badge/%E8%A6%86%E7%9B%96%E6%97%97%E8%88%B0%E9%A1%B9%E7%9B%AE-19-0969da?style=flat-square" />
+  <img alt="公开提案" src="https://img.shields.io/badge/%E5%85%AC%E5%BC%80%20PR%20%2F%20Issue-58-1f883d?style=flat-square" />
+  <img alt="独立缺陷" src="https://img.shields.io/badge/%E7%8B%AC%E7%AB%8B%E7%9C%9F%E5%AE%9E%E7%BC%BA%E9%99%B7-105-cf222e?style=flat-square" />
+  <img alt="发现周期" src="https://img.shields.io/badge/%E5%8F%91%E7%8E%B0%E5%91%A8%E6%9C%9F-4%E5%A4%A9%20(12--29~01--01)-bf8700?style=flat-square" />
   <img alt="上游已合入" src="https://img.shields.io/badge/%E4%B8%8A%E6%B8%B8%E5%B7%B2%E5%90%88%E5%85%A5%20Merged-3-8250df?style=flat-square" />
   <img alt="维护者批准" src="https://img.shields.io/badge/%E7%BB%B4%E6%8A%A4%E8%80%85%E5%B7%B2%E6%89%B9%E5%87%86%20Approved-4-1a7f37?style=flat-square" />
 </p>
 
-本仓库公开记录在 **3 天内（`2026-12-29` ~ `2026-12-31`）** 对 **18 个旗舰高可信与安全关键（Safety-Critical）开源项目最新主分支**自动发现并提交**精确最小修复与回归验证**的 **100 个独立真实缺陷**，全部直链上游公开 PR / Issue。
+本仓库公开记录在 **4 天内（`2026-12-29` ~ `2027-01-01`）** 对 **19 个旗舰高可信与安全关键（Safety-Critical）开源项目最新主分支**自动发现并提交**精确最小修复与回归验证**的 **105 个独立真实缺陷**，全部直链上游公开 PR / Issue。
 
-> **为什么这份实证具有代际说服力**：上述顶级开源库此前既经历了**传统静/动态分析工具多年的持续扫描**，也在**今年经历了多波 AI 驱动的开源社区集中挖掘**。在 72 小时内仍能自动化检出 100 个真实缺陷并给出可直接合入主线的精确最小修复，不仅表明高可信软件中依然存在大量未被暴露的深层隐患，也用公开可复核的真实案例实证了本方案相对传统方案与常规 AI 扫描的显著优越性。
+> **为什么这份实证具有代际说服力**：上述顶级开源库此前既经历了**传统静/动态分析工具多年的持续扫描**，也在**今年经历了多波 AI 驱动的开源社区集中挖掘**。在 4 天内仍能自动化检出 105 个真实缺陷并给出可直接合入主线的精确最小修复，不仅表明高可信软件中依然存在大量未被暴露的深层隐患，也用公开可复核的真实案例实证了本方案相对传统方案与常规 AI 扫描的显著优越性。
 
 - **实证与精确最小修复口径（Co-TDD 基座）**：不止于缺陷检出——每条记录均附带代码级根因分析、最小复现/回归测试与面向主线合入标准的**精确最小修复补丁**，直链上游公开 PR / Issue；问题类型采用 **MITRE CWE + 高可信嵌入式工程通用缺陷分类**，多缺陷合一 PR 以 `①②③` 逐项拆分精确计数。
 - **负责任披露原则**：涉及安全敏感、正处于上游协调披露期的私有安全通告（Private Advisory / 待公开 CVE）**绝不提前录入本公开仓库**，仅待上游完成修复并正式公开后纳入“已公开安全通告”章节。
 
-> **实测战绩汇总**（截至 `2026-12-31`）：覆盖 **18 个**旗舰开源嵌入式项目 · 累计公开提交 **56 项**上游 PR / Issue · 实测确认 **100 个**独立真实缺陷（其中 **3 项 PR 已获上游合入 Merged**、**4 项 PR 已获核心维护者批准 Approved**、**2 项 Issue 获维护者复现确认**）。
+> **实测战绩汇总**（截至 `2027-01-01`）：覆盖 **19 个**旗舰开源项目 · 累计公开提交 **58 项**上游 PR / Issue · 实测确认 **105 个**独立真实缺陷（其中 **3 项 PR 已获上游合入 Merged**、**4 项 PR 已获核心维护者批准 Approved**、**2 项 Issue 获维护者复现确认**）。
 
 ---
 
@@ -38,17 +38,18 @@
 | **Eclipse Paho Embedded C** (`eclipse-paho/paho.mqtt.embedded-c`) | MQTT 协议栈 | 3 | **6** | 3 项 PR 与 2 项 Issue 待审 |
 | **OpenAMP** (`OpenAMP/open-amp`) | AMP RPMsg / VirtIO / Remoteproc | 3 | **6** | 3 项 PR 审阅中（`#725`–`#727`，checkpatch 全部通过） |
 | **FreeRTOS corePKCS11** (`FreeRTOS/corePKCS11`) | 嵌入式 PKCS#11 封装层与 PAL | 2 | **6** | 2 项 PR 审阅中（`#223`–`#224`，附单测） |
+| **curl** (`curl/curl`) | 多协议传输库 (`libcurl`) | 2 | **5** | 2 项 PR 审阅中（`#24829`–`#24830`，`checksrc` 零告警通过） |
 | **CANopenNode** (`CANopenNode/CANopenNode`) | 工业总线 CANopen 协议栈 | 3 | **4** | 社区 7 小时内响应提交 PR `#681`，2 项 PR 待审 |
 | **Contiki-NG** (`contiki-ng/contiki-ng`) | 低功耗物联网 OS | 3 | **4** | **全部 3 项 PR 获维护者批准**（`#3381`/`#3382`/`#3383`） |
 | **Micro XRCE-DDS Client** (`eProsima/Micro-XRCE-DDS-Client`) | 嵌入式 ROS 2 / micro-ROS DDS | 3 | **4** | 3 项 PR 审阅中（`#445`–`#447`，DCO 全部通过） |
 | **LVGL** (`lvgl/lvgl`) | 嵌入式图形库 | 2 | **4** | 2 项 PR 活跃审阅中 |
 | **Eclipse ThreadX** (`eclipse-threadx/threadx`) | 安全认证 RTOS | 2 | **2** | **全部 2 项 PR 已合入**（`#955`、`#956`） |
-| **wolfMQTT** (`wolfSSL/wolfMQTT`) | 嵌入式 MQTT / MQTT-SN 协议栈 | 2 | **2** | 2 项 PR 审阅中（`#640`–`#641`，均附回归单测） |
+| **wolfMQTT** (`wolfSSL/wolfMQTT`) | 嵌入式 MQTT / MQTT-SN 协议栈 | 2 | **2** | 按维护者 CLA 政策转为 2 项 Issue 待修（`#642`–`#643`，原 PR `#640`–`#641`） |
 | **FreeRTOS-Plus-TCP** (`FreeRTOS/FreeRTOS-Plus-TCP`) | 嵌入式 TCP/IP 协议栈 | 1 | **2** | 1 项 PR 审阅中（附 5 项回归单测） |
 | **TinyUSB** (`hathach/tinyusb`) | 嵌入式 USB 协议栈 | 1 | **1** | 官方修复 PR `#4929` 审阅中（2 小时内采纳） |
 | **Mbed TLS** (`Mbed-TLS/mbedtls`) | TLS 与 PSA 密码学库 | 1 | **1** | 1 项 PR 审阅中（附 `ChangeLog.d`） |
 | **littlefs** (`littlefs-project/littlefs`) | 掉电安全 Flash 文件系统 | 1 | **1** | 1 项 Issue 与 1 项 PR 待审 |
-| **合计（18 个旗舰项目）** | **RTOS · DSP · AMP · ROS 2 · 协议栈 · 文件系统 · 密码库 · GUI** | **56** | **100** | **3 已合入 · 4 维护者批准 · 2 已确认** |
+| **合计（19 个旗舰项目）** | **RTOS · DSP · AMP · ROS 2 · HTTP/协议栈 · 文件系统 · 密码库 · GUI** | **58** | **105** | **3 已合入 · 4 维护者批准 · 2 已确认** |
 
 ---
 
@@ -104,15 +105,17 @@
 | **Micro XRCE-DDS Client** (`eProsima/Micro-XRCE-DDS-Client`) | **2** | 审阅中<br><sub>发现 2026-12-31</sub> | **共享内存 RPC `uint8_t >> 8` 恒零位移与错误回调参数缺陷（CWE-682 / CWE-686）**<br>`src/c/profile/shared_memory/shared_memory.c` `uxr_handle_shared_memory()`：① 以 `(entityKey[1] >> 8) + entityKey[0]` 重建 16 位 `object_id.id`（对 `uint8_t` 右移 8 位恒为 `0`），导致 `object_id.id >= 256` 的共享内存 RPC 响应全部丢弃；② 调用 `on_request` 与 `on_reply` 时误传 `on_topic_args` 替代 `on_request_args` / `on_reply_args` | [PR #445](https://github.com/eProsima/Micro-XRCE-DDS-Client/pull/445) |
 | **Micro XRCE-DDS Client** (`eProsima/Micro-XRCE-DDS-Client`) | **1** | 审阅中<br><sub>发现 2026-12-31</sub> | **TCP 2 字节长度前缀部分写重发偏移错误致帧损坏断链缺陷（CWE-670 / CWE-682）**<br>① `src/c/profile/transport/ip/tcp/tcp_transport.c` `send_tcp_msg()` 在 2 字节长度前缀发生 1 字节部分写后仍从偏移 `0` 重发 2 字节，导致线上重复写入前缀字节、帧损坏并主动断开 TCP 连接 | [PR #446](https://github.com/eProsima/Micro-XRCE-DDS-Client/pull/446) |
 | **Micro XRCE-DDS Client** (`eProsima/Micro-XRCE-DDS-Client`) | **1** | 审阅中<br><sub>发现 2026-12-31</sub> | **会话等待循环忽略剩余超时致累计阻塞越界缺陷（CWE-670）**<br>① `src/c/core/session/session.c` `uxr_run_session_until_one_status()` 每轮计算 `remaining_time` 却仍将原始 `timeout_ms` 传入 `listen_message_reliably()`，收到无关报文时累计等待时间超出调用方超时上限 | [PR #447](https://github.com/eProsima/Micro-XRCE-DDS-Client/pull/447) |
-| **wolfMQTT** (`wolfSSL/wolfMQTT`) | **1** | 审阅中<br><sub>发现 2026-12-31</sub> | **合法空载荷 MQTT-SN 发布无条件 `memcpy(dst, NULL, 0)` 未定义行为缺陷（CWE-476 / CWE-758）**<br>① `src/mqtt_sn_packet.c` `SN_Encode_Publish()` 允许 `total_len == 0 && buffer == NULL` 的合法空发布却无条件执行 `XMEMCPY()` 触发 C11 UB 与 UBSan 报错（附回归单测） | [PR #640](https://github.com/wolfSSL/wolfMQTT/pull/640) |
-| **wolfMQTT** (`wolfSSL/wolfMQTT`) | **1** | 审阅中<br><sub>发现 2026-12-31</sub> | **DTLS 非阻塞扩展长度帧头恢复覆写帧头损坏缺陷（CWE-670）**<br>① `src/mqtt_sn_packet.c` `SN_Packet_Read()` 在 DTLS 非阻塞模式读取扩展长度（`SN_PACKET_LEN_IND`）后 2 字节前未推进 `client->packet.stat` 离开 `MQTT_PK_BEGIN`，遇 `MQTT_CODE_CONTINUE` 重试时重新从偏移 `0` 读取并覆写 `rx_buf[0..1]`（附非阻塞回归单测） | [PR #641](https://github.com/wolfSSL/wolfMQTT/pull/641) |
+| **wolfMQTT** (`wolfSSL/wolfMQTT`) | **1** | Issue 已提交<br><sub>发现 2026-12-31</sub> | **合法空载荷 MQTT-SN 发布无条件 `memcpy(dst, NULL, 0)` 未定义行为缺陷（CWE-476 / CWE-758）**<br>① `src/mqtt_sn_packet.c` `SN_Encode_Publish()` 允许 `total_len == 0 && buffer == NULL` 的合法空发布却无条件执行 `XMEMCPY()` 触发 C11 UB 与 UBSan 报错（按维护者要求转提 Issue `#642`） | [Issue #642](https://github.com/wolfSSL/wolfMQTT/issues/642) · [PR #640](https://github.com/wolfSSL/wolfMQTT/pull/640) |
+| **wolfMQTT** (`wolfSSL/wolfMQTT`) | **1** | Issue 已提交<br><sub>发现 2026-12-31</sub> | **DTLS 非阻塞扩展长度帧头恢复覆写帧头损坏缺陷（CWE-670）**<br>① `src/mqtt_sn_packet.c` `SN_Packet_Read()` 在 DTLS 非阻塞模式读取扩展长度（`SN_PACKET_LEN_IND`）后 2 字节前未推进 `client->packet.stat` 离开 `MQTT_PK_BEGIN`，遇 `MQTT_CODE_CONTINUE` 重试时重新从偏移 `0` 读取并覆写 `rx_buf[0..1]`（按维护者要求转提 Issue `#643`） | [Issue #643](https://github.com/wolfSSL/wolfMQTT/issues/643) · [PR #641](https://github.com/wolfSSL/wolfMQTT/pull/641) |
 | **FreeRTOS corePKCS11** (`FreeRTOS/corePKCS11`) | **3** | 审阅中<br><sub>发现 2026-12-31</sub> | **POSIX PAL `ftell()` 负错回绕、短读泄漏与空文件名解引用缺陷（CWE-195 / CWE-401 / CWE-476）**<br>`source/portable/os/posix/core_pkcs11_pal.c`：① `prvReadData()` 将 `long ftell()` 负错误码 `-1L` 直接存入无符号 `size_t`，回绕为 `SIZE_MAX` 传入 `malloc()`；② `fread()` 短读失败路径未释放 `*ppucData` 且未清零输出参数导致内存泄漏；③ `PKCS11_PAL_FindObject()` 在标签未知时将空指针 `pcFileName` 直接传入 `prvFileExists()` / `fopen()` | [PR #223](https://github.com/FreeRTOS/corePKCS11/pull/223) |
 | **FreeRTOS corePKCS11** (`FreeRTOS/corePKCS11`) | **3** | 审阅中<br><sub>发现 2026-12-31</sub> | **零槽位越界读/会话泄漏与查找失败漏调 `C_FindObjectsFinal()` 缺陷（CWE-125 / CWE-401 / CWE-459）**<br>`source/core_pkcs11.c`：① `xInitializePkcs11Token()` 在 `xGetSlotList()` 返回 0 槽位时越界读取 `pxSlotId[0]`；② `xInitializePkcs11Session()` 在 0 槽位时跳过释放 `pxSlotId` 泄漏堆内存，并以未初始化 `*pxSession` 调用 `C_Login()` 且误返 `CKR_OK`；③ `xFindObjectWithLabelAndClass()` 在 `C_FindObjects()` 失败时漏调 `C_FindObjectsFinal()` 致会话查找态卡死（附封装层单测） | [PR #224](https://github.com/FreeRTOS/corePKCS11/pull/224) |
 | **ARM CMSIS-DSP** (`ARM-software/CMSIS-DSP`) | **2** | 审阅中<br><sub>发现 2026-12-31</sub> | **矩阵向量与矩阵乘法 `uint16_t` 行偏移回绕静默算错缺陷（CWE-190 / CWE-681）**<br>`Source/MatrixFunctions/`（7 文件）：① `arm_mat_vec_mult_{q15,q31}` 将扁平行偏移累加器 `i` 声明为 `uint16_t`，矩阵元素数 `>= 65536` 时按模 65536 回绕致后续行计算结果错误；② `arm_mat_mult_q7` 标量路径、`arm_mat_mult_q31` MVE 路径及 `arm_mat_cmplx_mult_{f16,f32,q31}` MVE 路径存在同类 `uint16_t i` 回绕缺陷 | [PR #423](https://github.com/ARM-software/CMSIS-DSP/pull/423) |
 | **ARM CMSIS-DSP** (`ARM-software/CMSIS-DSP`) | **2** | 审阅中<br><sub>发现 2026-12-31</sub> | **合法 Q31 域内有符号左移未定义行为缺陷（CWE-190 / CWE-758）**<br>`Source/ControllerFunctions/arm_sin_cos_q31.c` `arm_sin_cos_q31()`：① `indexS << CONTROLLER_Q31_SHIFT` 将 `uint16_t indexS`（负角区间 `[256..511]`）整型提升为有符号 `int` 后左移 23 位，对所有负角度 `theta < 0` 触发有符号左移溢出 UB；② 三次插值项 `(q63_t)Df << 32`、`3*(q63_t)Df << 31` 与 `(q63_t)d1 << 1` 对负有符号 `q63_t` 执行左移触发 C11 UB | [PR #424](https://github.com/ARM-software/CMSIS-DSP/pull/424) |
 | **ARM CMSIS-DSP** (`ARM-software/CMSIS-DSP`) | **2** | 审阅中<br><sub>发现 2026-12-31</sub> | **排序内核 `blockSize == 0` 无符号下溢越界访问缺陷（CWE-191 / CWE-787）**<br>`Source/SupportFunctions/`：① `arm_bubble_sort_f32()` 在 `blockSize == 0` 时将无符号 `blockSize - 1` 下溢为 `UINT32_MAX`，引发堆缓冲区越界读写；② `arm_selection_sort_f32()` 存在完全相同的 `blockSize - 1` 下溢越界缺陷 | [PR #425](https://github.com/ARM-software/CMSIS-DSP/pull/425) |
 | **ARM CMSIS-DSP** (`ARM-software/CMSIS-DSP`) | **2** | 审阅中<br><sub>发现 2026-12-31</sub> | **部分卷积边界检查溢出/下溢与 `numPoints == 0` 无限越界写循环缺陷（CWE-190 / CWE-191 / CWE-787）**<br>`Source/FilteringFunctions/arm_conv_partial_*.c`（全 9 文件）：① `(firstIndex + numPoints) > (srcALen + (srcBLen - 1U))` 存在 `firstIndex + numPoints` 32 位回绕与 `srcBLen == 0` 下溢（且漏判 `srcALen == 0`），绕过 `ARM_MATH_ARGUMENT_ERROR` 校验；② 4 处非 DSP 标量循环 `i <= (firstIndex + numPoints - 1)` 在 `firstIndex == 0, numPoints == 0` 时下溢为 `UINT32_MAX` 导致无界越界写 | [PR #426](https://github.com/ARM-software/CMSIS-DSP/pull/426) |
-| **合计（18 个开源项目 · 56 项提案）** | **100** | **3 已合入 · 4 已批准**<br><sub>2026-12-29 ~ 12-31</sub> | 覆盖内存越界写/读、双重释放、整数回绕/下溢/UB、有符号转无符号拷贝与分配溢出、空指针/泄漏、协议/RPC/TCP/MQTT-SN/URI/分区/USB 帧解析、DSP 矩阵/卷积/三角函数/排序内核缺陷、PKCS#11 封装层与 PAL 生命周期缺陷、大端编码错误、状态机与非阻塞状态损坏、未持锁释放、断言赋值失效、EEPROM/FIFO 数据损坏与 PSA 加密上下文释放等核心嵌入式缺陷族 | 56 项上游 PR / Issue |
+| **curl** (`curl/curl`) | **2** | 审阅中<br><sub>发现 2027-01-01</sub> | **自定义 `Host:` 去括号差一丢 NUL 与空 `cookiehost` 未释放缺陷（CWE-193 / CWE-20）**<br>`lib/http.c` `http_set_aptr_host()`：① `memmove(cookiehost, cookiehost + 1, strlen(cookiehost) - 1)` 遗漏末尾 `\0`，未闭合 `[` 时复制末字节损坏主机名；② 剥离 `[]` 或 `:port` 后空串未释放，保留 `""` 落入空域桶 `0`（`checksrc` 零告警通过） | [PR #24829](https://github.com/curl/curl/pull/24829) |
+| **curl** (`curl/curl`) | **3** | 审阅中<br><sub>发现 2027-01-01</sub> | **Netscape Cookie 解析器空字段与前缀布尔误匹配缺陷（CWE-20 / CWE-697）**<br>`lib/cookie.c` `parse_netscape()`：`curl_strnequal`/`strncmp(..., len)` 在空串（`len == 0`）及 `"T"`/`"TR"`/`"TRU"`/`"F"` 前缀下误判相等，导致 ① `tailmatch`（字段 1）误升为通配域、② 省略路径回退（字段 2）误触发致后续列错位、③ `secure`（字段 3）误置 `TRUE`（`checksrc` 零告警通过） | [PR #24830](https://github.com/curl/curl/pull/24830) |
+| **合计（19 个开源项目 · 58 项提案）** | **105** | **3 已合入 · 4 已批准**<br><sub>2026-12-29 ~ 2027-01-01</sub> | 覆盖内存越界写/读、双重释放、整数回绕/下溢/UB、有符号转无符号拷贝与分配溢出、空指针/泄漏、HTTP/Cookie/RPC/TCP/MQTT-SN/URI/分区/USB 帧解析、DSP 矩阵/卷积/三角函数/排序内核缺陷、PKCS#11 封装层与 PAL 生命周期缺陷、大端编码错误、状态机与非阻塞状态损坏、未持锁释放、断言赋值失效、EEPROM/FIFO 数据损坏与 PSA 加密上下文释放等核心缺陷族 | 58 项上游 PR / Issue |
 
 ---
 
