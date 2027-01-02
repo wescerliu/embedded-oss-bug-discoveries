@@ -8,21 +8,21 @@
 
 <p align="center">
   <img alt="开源项目" src="https://img.shields.io/badge/%E8%A6%86%E7%9B%96%E6%97%97%E8%88%B0%E9%A1%B9%E7%9B%AE-23-0969da?style=flat-square" />
-  <img alt="公开提案" src="https://img.shields.io/badge/%E5%85%AC%E5%BC%80%20PR%20%2F%20Issue-67-1f883d?style=flat-square" />
-  <img alt="独立缺陷" src="https://img.shields.io/badge/%E7%8B%AC%E7%AB%8B%E7%9C%9F%E5%AE%9E%E7%BC%BA%E9%99%B7-117-cf222e?style=flat-square" />
+  <img alt="公开提案" src="https://img.shields.io/badge/%E5%85%AC%E5%BC%80%20PR%20%2F%20Issue-66-1f883d?style=flat-square" />
+  <img alt="独立缺陷" src="https://img.shields.io/badge/%E7%8B%AC%E7%AB%8B%E7%9C%9F%E5%AE%9E%E7%BC%BA%E9%99%B7-114-cf222e?style=flat-square" />
   <img alt="发现周期" src="https://img.shields.io/badge/%E5%8F%91%E7%8E%B0%E5%91%A8%E6%9C%9F-4%E5%A4%A9%20(12--29~01--01)-bf8700?style=flat-square" />
   <img alt="上游已合入" src="https://img.shields.io/badge/%E4%B8%8A%E6%B8%B8%E5%B7%B2%E5%90%88%E5%85%A5%20Merged-7-8250df?style=flat-square" />
-  <img alt="维护者批准" src="https://img.shields.io/badge/%E7%BB%B4%E6%8A%A4%E8%80%85%E5%B7%B2%E6%89%B9%E5%87%86%20Approved-11-1a7f37?style=flat-square" />
+  <img alt="维护者批准" src="https://img.shields.io/badge/%E7%BB%B4%E6%8A%A4%E8%80%85%E5%B7%B2%E6%89%B9%E5%87%86%20Approved-12-1a7f37?style=flat-square" />
 </p>
 
-本仓库公开记录在 **4 天内（`2026-12-29` ~ `2027-01-01`）** 对 **23 个旗舰高可信与安全关键（Safety-Critical）开源项目最新主分支**自动发现并提交**精确最小修复与回归验证**的 **117 个独立真实缺陷**，全部直链上游公开 PR / Issue。
+本仓库公开记录在 **4 天内（`2026-12-29` ~ `2027-01-01`）** 对 **23 个旗舰高可信与安全关键（Safety-Critical）开源项目最新主分支**自动发现并提交**精确最小修复与回归验证**的 **114 个独立真实缺陷**，全部直链上游公开 PR / Issue。
 
-> **为什么这份实证具有代际说服力**：上述顶级开源库此前既经历了**传统静/动态分析工具多年的持续扫描**，也在**今年经历了多波 AI 驱动的开源社区集中挖掘**。在 4 天内仍能自动化检出 117 个真实缺陷并给出可直接合入主线的精确最小修复，不仅表明高可信软件中依然存在大量未被暴露的深层隐患，也用公开可复核的真实案例实证了本方案相对传统方案与常规 AI 扫描的显著优越性。
+> **为什么这份实证具有代际说服力**：上述顶级开源库此前既经历了**传统静/动态分析工具多年的持续扫描**，也在**今年经历了多波 AI 驱动的开源社区集中挖掘**。在 4 天内仍能自动化检出 114 个真实缺陷并给出可直接合入主线的精确最小修复，不仅表明高可信软件中依然存在大量未被暴露的深层隐患，也用公开可复核的真实案例实证了本方案相对传统方案与常规 AI 扫描的显著优越性。
 
 - **实证与精确最小修复口径（Co-TDD 基座）**：不止于缺陷检出——每条记录均附带代码级根因分析、最小复现/回归测试与面向主线合入标准的**精确最小修复补丁**，直链上游公开 PR / Issue；问题类型采用 **MITRE CWE + 高可信嵌入式工程通用缺陷分类**，多缺陷合一 PR 以 `①②③` 逐项拆分精确计数。
 - **负责任披露原则**：涉及安全敏感、正处于上游协调披露期的私有安全通告（Private Advisory / 待公开 CVE）**绝不提前录入本公开仓库**，仅待上游完成修复并正式公开后纳入“已公开安全通告”章节。
 
-> **实测战绩汇总**（截至 `2027-01-02`）：覆盖 **23 个**旗舰开源项目 · 累计公开提交 **67 项**上游 PR / Issue · 实测确认 **117 个**独立真实缺陷（其中 **7 项 PR 已获上游合入 Merged**、**11 项 PR 已获核心维护者批准 Approved**、**2 项 Issue 获维护者复现确认**）。
+> **实测战绩汇总**（截至 `2027-01-02`）：覆盖 **23 个**旗舰开源项目 · 累计公开提交 **66 项**上游 PR / Issue · 实测确认 **114 个**独立真实缺陷（其中 **7 项 PR 已获上游合入 Merged**、**12 项 PR 已获核心维护者批准 Approved**、**2 项 Issue 获维护者复现确认**）。
 
 ---
 
@@ -38,7 +38,7 @@
 | **Eclipse Paho Embedded C** (`eclipse-paho/paho.mqtt.embedded-c`) | MQTT 协议栈 | 3 | **6** | 3 项 PR 与 2 项 Issue 待审 |
 | **OpenAMP** (`OpenAMP/open-amp`) | AMP RPMsg / VirtIO / Remoteproc | 3 | **6** | 3 项 PR 审阅中（`#725`–`#727`，checkpatch 全部通过） |
 | **FreeRTOS corePKCS11** (`FreeRTOS/corePKCS11`) | 嵌入式 PKCS#11 封装层与 PAL | 2 | **6** | 2 项 PR 审阅中（`#223`–`#224`，附单测） |
-| **curl** (`curl/curl`) | 多协议传输库 (`libcurl`) | 2 | **5** | 2 项 PR 审阅中（`#24829`–`#24830`，`checksrc` 零告警通过） |
+| **curl** (`curl/curl`) | 多协议传输库 (`libcurl`) | 1 | **2** | **1 项 PR 获维护者批准**（`#24829`） |
 | **CANopenNode** (`CANopenNode/CANopenNode`) | 工业总线 CANopen 协议栈 | 3 | **4** | 社区 7 小时内响应提交 PR `#681`，2 项 PR 待审 |
 | **Contiki-NG** (`contiki-ng/contiki-ng`) | 低功耗物联网 OS | 3 | **4** | **全部 3 项 PR 获维护者批准**（`#3381`/`#3382`/`#3383`） |
 | **Micro XRCE-DDS Client** (`eProsima/Micro-XRCE-DDS-Client`) | 嵌入式 ROS 2 / micro-ROS DDS | 3 | **4** | 3 项 PR 审阅中（`#445`–`#447`，DCO 全部通过） |
@@ -53,7 +53,7 @@
 | **libavif** (`AOMediaCodec/libavif`) | AVIF 图像编解码与 ISOBMFF 容器 | 4 | **4** | 4 项 PR 审阅中（`#3593`–`#3596`） |
 | **WOFF2** (`google/woff2`) | Web Open Font Format 2 解码器 | 1 | **1** | 1 项 PR 审阅中（`#227`） |
 | **Opus** (`xiph/opus`) | 音频编解码库 (`libopus`) | 1 | **1** | 1 项 PR 审阅中（`#550`，ASan/UBSan 实测通过） |
-| **合计（23 个旗舰项目）** | **RTOS · DSP · AMP · ROS 2 · HTTP/协议栈 · 多媒体/字体 · 文件系统 · 密码库 · GUI** | **67** | **117** | **7 已合入 · 11 维护者批准 · 2 已确认** |
+| **合计（23 个旗舰项目）** | **RTOS · DSP · AMP · ROS 2 · HTTP/协议栈 · 多媒体/字体 · 文件系统 · 密码库 · GUI** | **66** | **114** | **7 已合入 · 12 维护者批准 · 2 已确认** |
 
 ---
 
@@ -118,8 +118,7 @@
 | **ARM CMSIS-DSP** (`ARM-software/CMSIS-DSP`) | **2** | 审阅中<br><sub>发现 2026-12-31</sub> | **合法 Q31 域内有符号左移未定义行为缺陷（CWE-190 / CWE-758）**<br>`Source/ControllerFunctions/arm_sin_cos_q31.c` `arm_sin_cos_q31()`：① `indexS << CONTROLLER_Q31_SHIFT` 将 `uint16_t indexS`（负角区间 `[256..511]`）整型提升为有符号 `int` 后左移 23 位，对所有负角度 `theta < 0` 触发有符号左移溢出 UB；② 三次插值项 `(q63_t)Df << 32`、`3*(q63_t)Df << 31` 与 `(q63_t)d1 << 1` 对负有符号 `q63_t` 执行左移触发 C11 UB | [PR #424](https://github.com/ARM-software/CMSIS-DSP/pull/424) |
 | **ARM CMSIS-DSP** (`ARM-software/CMSIS-DSP`) | **2** | 审阅中<br><sub>发现 2026-12-31</sub> | **排序内核 `blockSize == 0` 无符号下溢越界访问缺陷（CWE-191 / CWE-787）**<br>`Source/SupportFunctions/`：① `arm_bubble_sort_f32()` 在 `blockSize == 0` 时将无符号 `blockSize - 1` 下溢为 `UINT32_MAX`，引发堆缓冲区越界读写；② `arm_selection_sort_f32()` 存在完全相同的 `blockSize - 1` 下溢越界缺陷 | [PR #425](https://github.com/ARM-software/CMSIS-DSP/pull/425) |
 | **ARM CMSIS-DSP** (`ARM-software/CMSIS-DSP`) | **2** | 审阅中<br><sub>发现 2026-12-31</sub> | **部分卷积边界检查溢出/下溢与 `numPoints == 0` 无限越界写循环缺陷（CWE-190 / CWE-191 / CWE-787）**<br>`Source/FilteringFunctions/arm_conv_partial_*.c`（全 9 文件）：① `(firstIndex + numPoints) > (srcALen + (srcBLen - 1U))` 存在 `firstIndex + numPoints` 32 位回绕与 `srcBLen == 0` 下溢（且漏判 `srcALen == 0`），绕过 `ARM_MATH_ARGUMENT_ERROR` 校验；② 4 处非 DSP 标量循环 `i <= (firstIndex + numPoints - 1)` 在 `firstIndex == 0, numPoints == 0` 时下溢为 `UINT32_MAX` 导致无界越界写 | [PR #426](https://github.com/ARM-software/CMSIS-DSP/pull/426) |
-| **curl** (`curl/curl`) | **2** | 审阅中<br><sub>发现 2027-01-01</sub> | **自定义 `Host:` 去括号差一丢 NUL 与空 `cookiehost` 未释放缺陷（CWE-193 / CWE-20）**<br>`lib/http.c` `http_set_aptr_host()`：① `memmove(cookiehost, cookiehost + 1, strlen(cookiehost) - 1)` 遗漏末尾 `\0`，未闭合 `[` 时复制末字节损坏主机名；② 剥离 `[]` 或 `:port` 后空串未释放，保留 `""` 落入空域桶 `0`（`checksrc` 零告警通过） | [PR #24829](https://github.com/curl/curl/pull/24829) |
-| **curl** (`curl/curl`) | **3** | 审阅中<br><sub>发现 2027-01-01</sub> | **Netscape Cookie 解析器空字段与前缀布尔误匹配缺陷（CWE-20 / CWE-697）**<br>`lib/cookie.c` `parse_netscape()`：`curl_strnequal`/`strncmp(..., len)` 在空串（`len == 0`）及 `"T"`/`"TR"`/`"TRU"`/`"F"` 前缀下误判相等，导致 ① `tailmatch`（字段 1）误升为通配域、② 省略路径回退（字段 2）误触发致后续列错位、③ `secure`（字段 3）误置 `TRUE`（`checksrc` 零告警通过） | [PR #24830](https://github.com/curl/curl/pull/24830) |
+| **curl** (`curl/curl`) | **2** | **已批准 Approved**<br><sub>发现 2027-01-01</sub> | **自定义 `Host:` 去括号差一丢 NUL 与空 `cookiehost` 未释放缺陷（CWE-193 / CWE-20）**<br>`lib/http.c` `http_set_aptr_host()`：① `memmove(cookiehost, cookiehost + 1, strlen(cookiehost) - 1)` 遗漏末尾 `\0`，未闭合 `[` 时复制末字节损坏主机名；② 剥离 `[]` 或 `:port` 后空串未释放，保留 `""` 落入空域桶 `0`（`checksrc` 零告警通过，已补测试 `3460`/`3461`） | [PR #24829](https://github.com/curl/curl/pull/24829) |
 | **OpenType Sanitizer (OTS)** (`khaledhosny/ots`) | **2** | 审阅中<br><sub>发现 2027-01-01</sub> | **CFF/CFF2 字节码校验器与渲染器失同步缺陷（CWE-20 / CWE-707）**<br>`src/cff_charstring.cc`：① 路径算子未推进 `hint_state` 至 `kHm` 且 `hintmask`/`cntrmask` 接受后续隐式 stem 致跳过渲染器实际执行的未校验字节；② CFF2 `blend` 保留原始默认操作数而非压入 `dummy_result`，致渲染器按变体坐标调用未校验子程序 | [PR #375](https://github.com/khaledhosny/ots/pull/375) |
 | **OpenType Sanitizer (OTS)** (`khaledhosny/ots`) | **3** | 审阅中<br><sub>发现 2027-01-01</sub> | **CFF Private DICT 错位与双源 Local Subrs 漏校缺陷（CWE-20 / CWE-707）**<br>`src/cff.cc`、`src/cff_charstring.cc`：① 重复或缺失 `Private DICT` 致 `local_subrs_per_font` 索引偏移；② 非 CID 字体同时含顶层 `Private` 与 `FDArray` 时仅校 `FDArray` 而漏校 FreeType/HarfBuzz 实际使用的顶层子程序；③ 有 `FDArray` 无 `FDSelect` 时漏校 Font DICT 0 | [PR #376](https://github.com/khaledhosny/ots/pull/376) |
 | **WOFF2** (`google/woff2`) | **1** | 审阅中<br><sub>发现 2027-01-01</sub> | **简单字形点数未限幅致超大堆分配放大缺陷（CWE-770 / CWE-400）**<br>① `ReconstructGlyf()`（`src/woff2_dec.cc`）在强制校验 OpenType 简单字形 `<= 65536` 点上限前即按累计 `total_n_points` 分配 `new Point[]`，~1 MB 畸形字体触发 >1.2 GB 堆分配 | [PR #227](https://github.com/google/woff2/pull/227) |
@@ -128,7 +127,7 @@
 | **libavif** (`AOMediaCodec/libavif`) | **1** | 审阅中<br><sub>发现 2027-01-01</sub> | **`tmap` 色调映射项二次/三次复杂度全表扫描缺陷（CWE-407）**<br>① `avifDecoderDataFindToneMappedImageItem()`（`src/read.c`）对每个 `'tmap'` 项嵌套全量遍历 `meta->items` 与 `avifIsDimgInput()`，改为直接 `O(1)` 校验 `item->dimgInputs` | [PR #3595](https://github.com/AOMediaCodec/libavif/pull/3595) |
 | **libavif** (`AOMediaCodec/libavif`) | **1** | 审阅中<br><sub>发现 2027-01-01</sub> | **网格 Alpha 辅助项匹配二次/三次复杂度与空 ID 探测退化缺陷（CWE-407）**<br>① `avifMetaFindAlphaItem()`（`src/read.c`）三层嵌套扫描全表及 `O(N^2)` 探测未用项 ID，优化为排序分片表 + `bsearch`（`O(T log T + N + R log T)`）与 `O(N)` `maxItemID + 1` 分配 | [PR #3596](https://github.com/AOMediaCodec/libavif/pull/3596) |
 | **Opus** (`xiph/opus`) | **1** | 审阅中<br><sub>发现 2027-01-01</sub> | **`opus_packet_has_lbrr()` 1 字节越界读与畸形 CELT 漏检缺陷（CWE-125 / CWE-20）**<br>① `opus_packet_has_lbrr()`（`src/opus_decoder.c`）在调用 `opus_packet_parse()` 校验 `len <= 0` 前先调 `opus_packet_get_mode(packet)` 解引用 `packet[0]`，0 字节包触发越界/空读且畸形 CELT 包误返 `0`（ASan/UBSan 实测通过） | [PR #550](https://github.com/xiph/opus/pull/550) |
-| **合计（23 个开源项目 · 67 项提案）** | **117** | **7 已合入 · 11 已批准**<br><sub>2026-12-29 ~ 2027-01-01</sub> | 覆盖内存越界写/读、双重释放、整数回绕/下溢/UB、有符号转无符号拷贝与分配溢出、空指针/泄漏、HTTP/Cookie/RPC/TCP/MQTT-SN/URI/分区/USB/字体/AVIF/Opus 解析与算法放大、DSP 矩阵/卷积/三角函数/排序内核缺陷、PKCS#11 封装层与 PAL 生命周期缺陷、大端编码错误、状态机与非阻塞状态损坏、未持锁释放、断言赋值失效、EEPROM/FIFO 数据损坏与 PSA 加密上下文释放等核心缺陷族 | 67 项上游 PR / Issue |
+| **合计（23 个开源项目 · 66 项提案）** | **114** | **7 已合入 · 12 已批准**<br><sub>2026-12-29 ~ 2027-01-01</sub> | 覆盖内存越界写/读、双重释放、整数回绕/下溢/UB、有符号转无符号拷贝与分配溢出、空指针/泄漏、HTTP/Cookie/RPC/TCP/MQTT-SN/URI/分区/USB/字体/AVIF/Opus 解析与算法放大、DSP 矩阵/卷积/三角函数/排序内核缺陷、PKCS#11 封装层与 PAL 生命周期缺陷、大端编码错误、状态机与非阻塞状态损坏、未持锁释放、断言赋值失效、EEPROM/FIFO 数据损坏与 PSA 加密上下文释放等核心缺陷族 | 66 项上游 PR / Issue |
 
 ---
 
